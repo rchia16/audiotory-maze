@@ -1,0 +1,1 @@
+A sweep repeats every half second. The sound moves from left ear to right ear as the scan proceeds. The start is left, the middle ahead, and the end right. Higher pitch means nearer surfaces. Lower pitch means farther away.

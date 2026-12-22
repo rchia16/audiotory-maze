@@ -1,0 +1,19 @@
+{
+  "mode": "B_liquid",
+  "scene": "turning",
+  "samples": 504000,
+  "frames": 630,
+  "seed": 3114,
+  "fps": 60,
+  "files": {
+    "demonstrations/media/B_liquid/turning.mp4": "038800273e4c2ef4dbf9aaa987aebd7b6fcad5bc8e0f2237432d80fa3d4b188a",
+    "demonstrations/media/B_liquid/turning.wav": "854c527fed5090901ecadeb2bc87d690df77c7d775b19b6068ee0dab31ef61de",
+    "demonstrations/media/B_liquid/turning_events.jsonl": "dc1f21154c55c7fa4d7bf74d40e4c83bc8f1bb6d74f0d14ed6d2415aa7c1344b",
+    "demonstrations/trajectories/turning.csv": "962b1b82e47f4a7a54b4518a48eefb818d91da5cd07a6d1a5cd90e2b404fc50c",
+    "maps/demonstration_maps.json": "4d3abade78f2020e7570344dfefa919ada99fc3b00a0e4657a5e2c8f7c231ad3",
+    "assets/hrtf/kemar.npz": "935a282393590e4dd35acfab9a585c89e80a335169105ec3ed33e664495ccc65",
+    "reference/v0.4.0/sound_design.py": "59de8fa9cfb1302aa351c520c8ecdc4b74d96f6f88ed8e7c9a8c11fe5794d795",
+    "reference/v0.4.0/default.json": "142782f16000ce05bca5a35a6f451026ff4b5aca23a58eecef4dbccd91143972"
+  },
+  "source_release": "0.4.0"
+}

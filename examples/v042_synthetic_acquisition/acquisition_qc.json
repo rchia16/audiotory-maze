@@ -1,0 +1,17 @@
+{
+  "pass_": true,
+  "errors": [],
+  "warnings": [],
+  "counts": {
+    "events": 11,
+    "pose": 120,
+    "observations": 3,
+    "audio_events": 58,
+    "audio_clock": 24,
+    "segments": 3
+  },
+  "largest_pose_gap_s": 0.01,
+  "audio_segments": 1,
+  "max_component_residual_pcm24_lsb": 0,
+  "pass": true
+}

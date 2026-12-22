@@ -1,0 +1,11 @@
+kind,mode,task,seed,participant,synthetic,index,success,path_length_m,duration_s,visit
+navigation,D_click_pop,door,4040,SIM,True,124,True,8,25,SYNTHETIC_ONLY
+navigation,D_click_pop,bend,4041,SIM,True,125,True,8,25,SYNTHETIC_ONLY
+navigation,E_path_control,door,4043,SIM,True,127,True,8,25,SYNTHETIC_ONLY
+navigation,E_path_control,bend,4044,SIM,True,128,True,8,25,SYNTHETIC_ONLY
+navigation,C_scan,door,4046,SIM,True,130,True,8,25,SYNTHETIC_ONLY
+navigation,C_scan,bend,4047,SIM,True,131,True,8,25,SYNTHETIC_ONLY
+navigation,A_probe,door,4049,SIM,True,133,True,8,25,SYNTHETIC_ONLY
+navigation,A_probe,bend,4050,SIM,True,134,True,8,25,SYNTHETIC_ONLY
+navigation,B_liquid,door,4052,SIM,True,136,True,8,25,SYNTHETIC_ONLY
+navigation,B_liquid,bend,4053,SIM,True,137,True,8,25,SYNTHETIC_ONLY

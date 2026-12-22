@@ -1,0 +1,20 @@
+{
+  "mode": "C_scan",
+  "scene": "turning",
+  "samples": 504000,
+  "frames": 630,
+  "seed": 3114,
+  "fps": 60,
+  "files": {
+    "demonstrations/media/C_scan/turning.mp4": "aa4825dde951dbaa6ff95a0eabad1cbdd47de1c94f2bb600f74a5b603c913571",
+    "demonstrations/media/C_scan/turning.wav": "f54d2ee9ae36a1b636ff7458926ee71b56e0e8a26118c0ca955fa3365058ae8a",
+    "demonstrations/media/C_scan/turning_events.jsonl": "e6958ed14b18d55382e202d1bb2bca0fcc35035e5673abdda7605c84c80d0bec",
+    "demonstrations/trajectories/turning.csv": "962b1b82e47f4a7a54b4518a48eefb818d91da5cd07a6d1a5cd90e2b404fc50c",
+    "maps/demonstration_maps.json": "4d3abade78f2020e7570344dfefa919ada99fc3b00a0e4657a5e2c8f7c231ad3",
+    "assets/hrtf/kemar.npz": "935a282393590e4dd35acfab9a585c89e80a335169105ec3ed33e664495ccc65",
+    "reference/v0.4.0/sound_design.py": "59de8fa9cfb1302aa351c520c8ecdc4b74d96f6f88ed8e7c9a8c11fe5794d795",
+    "reference/v0.4.0/default.json": "142782f16000ce05bca5a35a6f451026ff4b5aca23a58eecef4dbccd91143972"
+  },
+  "source_release": "0.4.0",
+  "spatialisation": "centre"
+}

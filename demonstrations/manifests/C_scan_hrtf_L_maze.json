@@ -1,0 +1,20 @@
+{
+  "mode": "C_scan",
+  "scene": "L_maze",
+  "samples": 2160000,
+  "frames": 2700,
+  "source_release": "0.4.1",
+  "spatialisation": "hrtf",
+  "seed": 3116,
+  "fps": 60,
+  "files": {
+    "demonstrations/media/C_scan_hrtf/L_maze.mp4": "4b559446c6b0ae8484a28f338fa75ae05c80ee51ab5e8167d2dff3f6c88f7a01",
+    "demonstrations/media/C_scan_hrtf/L_maze.wav": "8b5101354cbb8a6b696d60d047beeb9ac8838f7e9183e2551f75ab32fadd436a",
+    "demonstrations/media/C_scan_hrtf/L_maze_events.jsonl": "082428f25a61495e3065c586d24c40607c0c7475907986965caae3051ba35cdf",
+    "demonstrations/trajectories/L_maze.csv": "41f32b7b2556d4fcb29ac03ea21924e6baf70d20686f9fa457022a24399bd9fa",
+    "maps/demonstration_maps.json": "4d3abade78f2020e7570344dfefa919ada99fc3b00a0e4657a5e2c8f7c231ad3",
+    "assets/hrtf/kemar.npz": "935a282393590e4dd35acfab9a585c89e80a335169105ec3ed33e664495ccc65",
+    "reference/v0.4.1-edge/sound_design.py": "07aeb9e2ae8472fcd74ed62eb8cd532e4149514f57f0f3849d6b5fa3fc3b6b0c",
+    "reference/v0.4.1-edge/default.json": "2112a415d2aadf4a5f521d35edd333948a49b1bc21ebfd002d414321bd681614"
+  }
+}

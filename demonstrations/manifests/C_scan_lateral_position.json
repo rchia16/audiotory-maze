@@ -1,0 +1,20 @@
+{
+  "mode": "C_scan",
+  "scene": "lateral_position",
+  "samples": 504000,
+  "frames": 630,
+  "seed": 3112,
+  "fps": 60,
+  "files": {
+    "demonstrations/media/C_scan/lateral_position.mp4": "1668319368b3789b14e8bcf1ebc76fd13431982838963582c90ceead682ec54d",
+    "demonstrations/media/C_scan/lateral_position.wav": "65dc4d43ef78b99f04a5d06d7716674eed228bc24bea60717e7bcaf0bafb3873",
+    "demonstrations/media/C_scan/lateral_position_events.jsonl": "3b8e29dd9c03472f9d031d8b1737ad713b1e83521c38faaff45a4cbcafb80349",
+    "demonstrations/trajectories/lateral_position.csv": "aa947876866a2829c057755283f4f1a6aa33278cbd2018f779dc27d243cc4f35",
+    "maps/demonstration_maps.json": "4d3abade78f2020e7570344dfefa919ada99fc3b00a0e4657a5e2c8f7c231ad3",
+    "assets/hrtf/kemar.npz": "935a282393590e4dd35acfab9a585c89e80a335169105ec3ed33e664495ccc65",
+    "reference/v0.4.0/sound_design.py": "59de8fa9cfb1302aa351c520c8ecdc4b74d96f6f88ed8e7c9a8c11fe5794d795",
+    "reference/v0.4.0/default.json": "142782f16000ce05bca5a35a6f451026ff4b5aca23a58eecef4dbccd91143972"
+  },
+  "source_release": "0.4.0",
+  "spatialisation": "centre"
+}

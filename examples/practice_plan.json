@@ -1,0 +1,47 @@
+[
+  {
+    "trial_id": "t001",
+    "map_id": "L_000",
+    "mode": "A_probe",
+    "stage": "practice",
+    "task": "navigation",
+    "mapping": "identity",
+    "seed": 3995092763
+  },
+  {
+    "trial_id": "t002",
+    "map_id": "L_000",
+    "mode": "B_liquid",
+    "stage": "practice",
+    "task": "navigation",
+    "mapping": "identity",
+    "seed": 437258996
+  },
+  {
+    "trial_id": "t003",
+    "map_id": "L_000",
+    "mode": "E_path_control",
+    "stage": "practice",
+    "task": "navigation",
+    "mapping": "identity",
+    "seed": 1595813699
+  },
+  {
+    "trial_id": "t004",
+    "map_id": "L_000",
+    "mode": "C_scan",
+    "stage": "practice",
+    "task": "navigation",
+    "mapping": "identity",
+    "seed": 1804786842
+  },
+  {
+    "trial_id": "t005",
+    "map_id": "L_000",
+    "mode": "D_click_pop",
+    "stage": "practice",
+    "task": "navigation",
+    "mapping": "identity",
+    "seed": 2831814543
+  }
+]

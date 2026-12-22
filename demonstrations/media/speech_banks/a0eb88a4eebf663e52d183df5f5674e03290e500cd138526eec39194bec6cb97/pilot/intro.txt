@@ -1,0 +1,1 @@
+Approach a wall. Shift left. Then explore an opening.

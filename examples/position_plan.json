@@ -1,0 +1,6 @@
+[
+  {"trial_id":"t001","map_id":"corridor_uniform","start_pose":[3,0.4,0],"mode":"A_probe","stage":"baseline","task":"lateral_offset","mapping":"identity","seed":101},
+  {"trial_id":"t002","map_id":"corridor_uniform","start_pose":[3,-0.4,0],"mode":"A_probe","stage":"baseline","task":"lateral_offset","mapping":"identity","seed":102},
+  {"trial_id":"t003","map_id":"corridor_uniform","start_pose":[3,0,0],"mode":"A_probe","stage":"baseline","task":"lateral_span","mapping":"identity","seed":103},
+  {"trial_id":"t004","map_id":"corridor_narrowing","start_pose":[7,0,0],"mode":"A_probe","stage":"transfer","task":"lateral_span","mapping":"identity","seed":104}
+]

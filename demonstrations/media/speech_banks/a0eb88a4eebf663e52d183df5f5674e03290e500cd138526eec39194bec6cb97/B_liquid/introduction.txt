@@ -1,0 +1,1 @@
+Compare the bubbles on your left and right. Stronger bubbles generally mean closer surfaces. More frequent bubbles mean more of that region is within sensing range. Listen to the whole texture. Turn slowly and compare both sides. Quiet areas can be beyond range.

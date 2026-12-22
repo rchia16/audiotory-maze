@@ -1,0 +1,42 @@
+[
+  {
+    "mode": "A_probe",
+    "seed": 20261217,
+    "samples": 560160,
+    "duration_s": 11.67,
+    "peak": 0.3604493750276426,
+    "clipped_samples": 0
+  },
+  {
+    "mode": "B_liquid",
+    "seed": 20261217,
+    "samples": 560160,
+    "duration_s": 11.67,
+    "peak": 0.2616727181315718,
+    "clipped_samples": 0
+  },
+  {
+    "mode": "C_scan",
+    "seed": 20261217,
+    "samples": 560160,
+    "duration_s": 11.67,
+    "peak": 0.09706817930985669,
+    "clipped_samples": 0
+  },
+  {
+    "mode": "D_click_pop",
+    "seed": 20261217,
+    "samples": 560160,
+    "duration_s": 11.67,
+    "peak": 0.32673067394227195,
+    "clipped_samples": 0
+  },
+  {
+    "mode": "E_path_control",
+    "seed": 20261217,
+    "samples": 560160,
+    "duration_s": 11.67,
+    "peak": 0.09259947294089346,
+    "clipped_samples": 0
+  }
+]

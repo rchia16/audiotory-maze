@@ -1,0 +1,6 @@
+kind,mode,task,level,delta,values,answer,seed,participant,synthetic,index,visit
+practice,A_probe,opening,1,24,[24],1,812,SIM,True,1,SYNTHETIC_ONLY
+practice,B_liquid,opening,1,24,[-24],2,812,SIM,True,28,SYNTHETIC_ONLY
+practice,E_path_control,opening,1,24,[24],1,812,SIM,True,55,SYNTHETIC_ONLY
+practice,C_scan,opening,1,24,[24],1,812,SIM,True,70,SYNTHETIC_ONLY
+practice,D_click_pop,opening,1,24,[-24],2,812,SIM,True,97,SYNTHETIC_ONLY

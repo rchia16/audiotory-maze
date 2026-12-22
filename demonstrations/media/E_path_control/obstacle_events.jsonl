@@ -1,0 +1,34 @@
+{"cue": "flute", "onset_sample": 0, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 0}
+{"cue": "drop", "onset_sample": 0, "range_m": 3.5, "gain": 1.0, "snapshot_sample": 0}
+{"cue": "flute", "onset_sample": 16800, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 16800}
+{"cue": "flute", "onset_sample": 33600, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 33600}
+{"cue": "flute", "onset_sample": 50400, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 50400}
+{"cue": "flute", "onset_sample": 67200, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 67200}
+{"cue": "flute", "onset_sample": 84000, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 84000}
+{"cue": "drop", "onset_sample": 96000, "range_m": 3.5, "gain": 1.0, "snapshot_sample": 84000}
+{"cue": "flute", "onset_sample": 100800, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 100800}
+{"cue": "flute", "onset_sample": 117600, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 117600}
+{"cue": "flute", "onset_sample": 134400, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 134400}
+{"cue": "flute", "onset_sample": 151200, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 151200}
+{"cue": "flute", "onset_sample": 168000, "path_angle_deg": -13.0, "front_range_m": 2.0, "local_clearance_m": 3.5, "pitch_hz": 594.1539763140037, "gain": 0.14125375446227545, "drop_interval_s": 1.0, "snapshot_sample": 168000}
+{"cue": "flute", "onset_sample": 184800, "path_angle_deg": -13.0, "front_range_m": 2.0, "local_clearance_m": 3.5, "pitch_hz": 594.1539763140037, "gain": 0.14125375446227545, "drop_interval_s": 1.0, "snapshot_sample": 184800}
+{"cue": "flute", "onset_sample": 201600, "path_angle_deg": -13.0, "front_range_m": 2.0, "local_clearance_m": 3.5, "pitch_hz": 594.1539763140037, "gain": 0.14125375446227545, "drop_interval_s": 1.0, "snapshot_sample": 201600}
+{"cue": "flute", "onset_sample": 218400, "path_angle_deg": -13.0, "front_range_m": 2.0, "local_clearance_m": 3.5, "pitch_hz": 594.1539763140037, "gain": 0.14125375446227545, "drop_interval_s": 1.0, "snapshot_sample": 218400}
+{"cue": "flute", "onset_sample": 235200, "path_angle_deg": -13.0, "front_range_m": 2.0, "local_clearance_m": 3.5, "pitch_hz": 594.1539763140037, "gain": 0.14125375446227545, "drop_interval_s": 1.0, "snapshot_sample": 235200}
+{"cue": "flute", "onset_sample": 252000, "path_angle_deg": -13.0, "front_range_m": 2.0, "local_clearance_m": 3.5, "pitch_hz": 594.1539763140037, "gain": 0.14125375446227545, "drop_interval_s": 1.0, "snapshot_sample": 252000}
+{"cue": "flute", "onset_sample": 268800, "path_angle_deg": -13.0, "front_range_m": 2.0, "local_clearance_m": 3.5, "pitch_hz": 594.1539763140037, "gain": 0.14125375446227545, "drop_interval_s": 1.0, "snapshot_sample": 268800}
+{"cue": "flute", "onset_sample": 285600, "path_angle_deg": -13.0, "front_range_m": 2.0, "local_clearance_m": 3.5, "pitch_hz": 594.1539763140037, "gain": 0.14125375446227545, "drop_interval_s": 1.0, "snapshot_sample": 285600}
+{"cue": "flute", "onset_sample": 302400, "path_angle_deg": -13.0, "front_range_m": 2.0, "local_clearance_m": 3.5, "pitch_hz": 594.1539763140037, "gain": 0.14125375446227545, "drop_interval_s": 1.0, "snapshot_sample": 302400}
+{"cue": "flute", "onset_sample": 319200, "path_angle_deg": -13.0, "front_range_m": 2.0, "local_clearance_m": 3.5, "pitch_hz": 594.1539763140037, "gain": 0.14125375446227545, "drop_interval_s": 1.0, "snapshot_sample": 319200}
+{"cue": "flute", "onset_sample": 336000, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 336000}
+{"cue": "drop", "onset_sample": 336000, "range_m": 3.5, "gain": 1.0, "snapshot_sample": 336000}
+{"cue": "flute", "onset_sample": 352800, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 352800}
+{"cue": "flute", "onset_sample": 369600, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 369600}
+{"cue": "flute", "onset_sample": 386400, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 386400}
+{"cue": "flute", "onset_sample": 403200, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 403200}
+{"cue": "flute", "onset_sample": 420000, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 420000}
+{"cue": "drop", "onset_sample": 432000, "range_m": 3.5, "gain": 1.0, "snapshot_sample": 420000}
+{"cue": "flute", "onset_sample": 436800, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 436800}
+{"cue": "flute", "onset_sample": 453600, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 453600}
+{"cue": "flute", "onset_sample": 470400, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 470400}
+{"cue": "flute", "onset_sample": 487200, "path_angle_deg": 0.0, "front_range_m": 3.5, "local_clearance_m": 3.5, "pitch_hz": 440.0, "gain": 0.00031622776601683794, "drop_interval_s": 2.0, "snapshot_sample": 487200}

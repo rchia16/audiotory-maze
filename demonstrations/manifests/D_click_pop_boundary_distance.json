@@ -1,0 +1,19 @@
+{
+  "mode": "D_click_pop",
+  "scene": "boundary_distance",
+  "samples": 504000,
+  "frames": 630,
+  "seed": 3110,
+  "fps": 60,
+  "files": {
+    "demonstrations/media/D_click_pop/boundary_distance.mp4": "e15033169283f8727724e880d6a5bc841d112f2db8819a8d03ca2f3a6766cc8f",
+    "demonstrations/media/D_click_pop/boundary_distance.wav": "48e1c3f7da99d3fb011da5405efa6d46850bd283666688576cc4c5e675a38ea2",
+    "demonstrations/media/D_click_pop/boundary_distance_events.jsonl": "a04f006458ed26d5d8f16e63f1b9731e871196b19cd2380f5bc6f53cb1b37fe3",
+    "demonstrations/trajectories/boundary_distance.csv": "c15cb96a8b3c0572f929b4f7306666b62cc1c1f981d853c1e880e9e657c62d5a",
+    "maps/demonstration_maps.json": "4d3abade78f2020e7570344dfefa919ada99fc3b00a0e4657a5e2c8f7c231ad3",
+    "assets/hrtf/kemar.npz": "935a282393590e4dd35acfab9a585c89e80a335169105ec3ed33e664495ccc65",
+    "reference/v0.4.0/sound_design.py": "59de8fa9cfb1302aa351c520c8ecdc4b74d96f6f88ed8e7c9a8c11fe5794d795",
+    "reference/v0.4.0/default.json": "142782f16000ce05bca5a35a6f451026ff4b5aca23a58eecef4dbccd91143972"
+  },
+  "source_release": "0.4.0"
+}

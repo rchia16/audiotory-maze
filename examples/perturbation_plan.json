@@ -1,0 +1,6 @@
+[
+  {"trial_id":"t001","map_id":"corridor_obstacle_removed","mode":"A_probe","stage":"baseline","task":"navigation","mapping":"identity","seed":11},
+  {"trial_id":"t002","map_id":"corridor_obstacle","mode":"A_probe","stage":"transfer","task":"navigation","mapping":"identity","seed":12},
+  {"trial_id":"t003","map_id":"corridor_obstacle_removed","mode":"A_probe","stage":"transfer","task":"navigation","mapping":"reverse_depth","seed":13},
+  {"trial_id":"t004","map_id":"corridor_obstacle_removed","mode":"A_probe","stage":"transfer","task":"navigation","mapping":"identity","seed":14,"switch_to":"corridor_obstacle","switch_after_s":3}
+]

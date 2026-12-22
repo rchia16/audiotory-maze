@@ -1,0 +1,1 @@
+Listen for the ready sound, then the rising success chime.

@@ -1,0 +1,11 @@
+mode,task,n,completions,median_duration_s,mean_path_m,timing_flags
+D_click_pop,door,1,1,25,8,0
+D_click_pop,bend,1,1,25,8,0
+E_path_control,door,1,1,25,8,0
+E_path_control,bend,1,1,25,8,0
+C_scan,door,1,1,25,8,0
+C_scan,bend,1,1,25,8,0
+A_probe,door,1,1,25,8,0
+A_probe,bend,1,1,25,8,0
+B_liquid,door,1,1,25,8,0
+B_liquid,bend,1,1,25,8,0

@@ -1,0 +1,16 @@
+{
+  "recording_id": "99b68ef96e0d47ce92666c85c70b3d7d",
+  "visit_id": "synthetic-visit",
+  "counts": {
+    "events": 11,
+    "segments": 3,
+    "pose": 120,
+    "audio_clock": 24,
+    "audio_events": 58,
+    "observations": 3
+  },
+  "errors": [],
+  "native_error": null,
+  "lsl_requested": false,
+  "lsl_required": false
+}

@@ -1,0 +1,19 @@
+{
+  "protocols": {
+    "A_probe": "Depth probe",
+    "B_liquid": "Liquid texture",
+    "C_scan": "Left-to-right scan",
+    "D_click_pop": "Click and return",
+    "E_path_control": "Local path guidance"
+  },
+  "scenarios": {
+    "boundary_distance": "Approach the end wall from three metres to half a metre.",
+    "corridor_width": "Compare narrow, medium and wide corridors from the centre.",
+    "lateral_position": "Move from the centre towards the left wall, then towards the right.",
+    "doorway": "Compare three openings at the same distance, from narrow to wide.",
+    "turning": "Compare three right turns of increasing angle, then face each exit.",
+    "obstacle": "Compare a clear corridor, a central obstacle, then a clear corridor.",
+    "L_maze": "Follow the first corridor, turn right and approach the end wall.",
+    "brief": "Approach the wall, shift left, then explore an opening."
+  }
+}

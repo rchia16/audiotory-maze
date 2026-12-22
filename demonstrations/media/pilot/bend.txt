@@ -1,0 +1,1 @@
+Find the end of the corridor around a corner. Press space after the ready sound.

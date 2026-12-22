@@ -1,0 +1,1 @@
+Listen for short pulses. A brighter, louder pulse means a nearer surface. A muffled, quieter pulse means more distance. The apparent sound direction tells you where the surface was sampled. Straight ahead is checked most often. Turn slowly to compare a wall with an opening.

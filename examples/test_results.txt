@@ -1,0 +1,35 @@
+test_click_schedule (test_lab.AudioTests.test_click_schedule) ... ok
+test_depth_reversal (test_lab.AudioTests.test_depth_reversal) ... ok
+test_determinism_and_events (test_lab.AudioTests.test_determinism_and_events) ... ok
+test_probe_coverage (test_lab.AudioTests.test_probe_coverage) ... ok
+test_stereo_orientation (test_lab.AudioTests.test_stereo_orientation) ... ok
+test_all_maps_valid_endpoints (test_lab.GeometryTests.test_all_maps_valid_endpoints) ... ok
+test_nav_metrics (test_lab.GeometryTests.test_nav_metrics) ... ok
+test_obstacle_blocks_swept_motion (test_lab.GeometryTests.test_obstacle_blocks_swept_motion) ... ok
+test_original_replay_geometry (test_lab.GeometryTests.test_original_replay_geometry) ... ok
+test_signed_offset_and_turn (test_lab.GeometryTests.test_signed_offset_and_turn) ... ok
+test_callback_simulated_clock_and_underrun (test_lab.SessionTests.test_callback_simulated_clock_and_underrun) ... ok
+test_dynamic_map_plan_and_record (test_lab.SessionTests.test_dynamic_map_plan_and_record) ... ok
+test_session_pcm_roundtrip (test_lab.SessionTests.test_session_pcm_roundtrip) ... ok
+test_williams (test_lab.SessionTests.test_williams) ... ok
+test_collision_and_stop (test_personalisation.MovementTests.test_collision_and_stop) ... ok
+test_held_and_tap (test_personalisation.MovementTests.test_held_and_tap) ... ok
+test_reversal_and_cancellation (test_personalisation.MovementTests.test_reversal_and_cancellation) ... ok
+test_timing_gap_and_goal (test_personalisation.MovementTests.test_timing_gap_and_goal) ... ok
+test_turn_and_diagonal (test_personalisation.MovementTests.test_turn_and_diagonal) ... ok
+test_end_to_end_and_lock_guards (test_personalisation.PersonalisationTests.test_end_to_end_and_lock_guards) ... ok
+test_plans_and_preset_equations (test_personalisation.PersonalisationTests.test_plans_and_preset_equations) ... ok
+test_qc_failure_blocks_selection (test_personalisation.PersonalisationTests.test_qc_failure_blocks_selection) ... ok
+test_final_goal_no_false_ready (test_trial_cues.AppCueTests.test_final_goal_no_false_ready) ... ok
+test_goal_then_next (test_trial_cues.AppCueTests.test_goal_then_next) ... ok
+test_initial_ready_and_start_gate (test_trial_cues.AppCueTests.test_initial_ready_and_start_gate) ... ok
+test_disabled (test_trial_cues.CueTests.test_disabled) ... ok
+test_invalid_config (test_trial_cues.CueTests.test_invalid_config) ... ok
+test_retry_does_not_repeat_completed_goal (test_trial_cues.CueTests.test_retry_does_not_repeat_completed_goal) ... ok
+test_success_and_ready_order (test_trial_cues.CueTests.test_success_and_ready_order) ... ok
+test_waveforms (test_trial_cues.CueTests.test_waveforms) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.803s
+
+OK

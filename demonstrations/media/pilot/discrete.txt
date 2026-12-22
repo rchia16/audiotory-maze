@@ -1,0 +1,1 @@
+Tap up to move forward, down for back, left and right to rotate.

@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "audio": {
+    "sample_rate_hz": 48000,
+    "block_s": 0.05,
+    "queue_blocks": 3,
+    "reference_rms_dbfs": -30,
+    "output_gain": 1.0,
+    "peak_ceiling": 0.95,
+    "record_pcm": true,
+    "hrir": "assets/hrtf/kemar.npz",
+    "gain": {
+      "A_probe": 2.813141660096135,
+      "B_liquid": 3102.794417740135,
+      "C_scan": 0.13608675093186176,
+      "D_click_pop": 0.008603678582227322,
+      "E_path_control": 0.10232512379780853
+    },
+    "depth_gamma": 1.0
+  },
+  "navigation": {
+    "step_m": 0.25,
+    "turn_deg": 30,
+    "body_radius_m": 0.15,
+    "goal_radius_m": 0.35,
+    "endpoint_inset_m": 0.35,
+    "timeout_s": 180,
+    "feedback": false,
+    "movement_mode": "smooth",
+    "speed_m_s": 0.6,
+    "rotation_deg_s": 60.0,
+    "max_step_s": 0.01,
+    "max_gap_s": 0.1
+  },
+  "A_probe": {
+    "slot_s": 0.1,
+    "pulse_s": 0.087,
+    "ramp_s": 0.008,
+    "bandpass_hz": [
+      180,
+      15000
+    ],
+    "bandpass_order": 2,
+    "inner_angles_deg": [
+      5,
+      -5,
+      10,
+      -10,
+      15,
+      -15
+    ],
+    "outer_angles_deg": [
+      30,
+      -30,
+      50,
+      -50
+    ],
+    "distance_anchors_m": [
+      0.4,
+      1.95,
+      3.5
+    ],
+    "cutoff_anchors_hz": [
+      24000,
+      5000,
+      800
+    ],
+    "q_anchors": [
+      1,
+      1,
+      0.7
+    ],
+    "inverse_gain_numerator_m": 0.4,
+    "nyquist_fraction": 0.49
+  },
+  "B_liquid": {
+    "edges_deg": [
+      -60,
+      -35,
+      -20,
+      -10,
+      -5,
+      5,
+      10,
+      20,
+      35,
+      60
+    ],
+    "ray_spacing_deg": 1,
+    "range_m": 3.5,
+    "snapshot_s": 0.35,
+    "max_rate_hz": 500,
+    "density_exponent": 2,
+    "depth_exponent": 2,
+    "radius_m": [
+      0.001,
+      0.005
+    ],
+    "radius_gamma": 1,
+    "depth_gamma": 1,
+    "resonance_constant": 3,
+    "damping_a": 0.13,
+    "damping_b": 0.0072,
+    "amplitude_radius_exponent": 1.5,
+    "rise_threshold": 0.5,
+    "rise_damping_factor": 0.5,
+    "decay_constants": 7,
+    "max_duration_s": 0.22
+  },
+  "C_scan": {
+    "angles_deg": [
+      50,
+      30,
+      15,
+      10,
+      5,
+      0,
+      -5,
+      -10,
+      -15,
+      -30,
+      -50
+    ],
+    "scan_s": 0.5,
+    "first_onset_s": 0.01,
+    "last_onset_s": 0.49,
+    "tone_s": 0.02,
+    "ramp_s": 0.008,
+    "distance_m": [
+      0.4,
+      3.5
+    ],
+    "pitch_hz": [
+      500,
+      5000
+    ]
+  },
+  "D_click_pop": {
+    "cadence_s": 1.75,
+    "ray_count_per_axis": 30,
+    "fov_deg": 90,
+    "range_m": 3,
+    "delay_s_per_m": 0.45,
+    "return_gain_floor": 0.35,
+    "return_gain_span": 0.65,
+    "click_s": 0.006,
+    "click_gain": 18,
+    "pop_s": 0.055,
+    "pop_frequency_hz": 690,
+    "pop_chirp_coefficient": -1700,
+    "pop_decay_s": 0.011,
+    "pop_ramp_s": 0.0015,
+    "pan_limit_deg": 90
+  },
+  "E_path_control": {
+    "snapshot_s": 0.35,
+    "angles_deg": [
+      -29,
+      29
+    ],
+    "step_deg": 1,
+    "range_m": 3.5,
+    "smoothing_rays": 7,
+    "azimuth_multiplier": 3,
+    "flute_base_hz": 440,
+    "flute_octave_at_deg": 30,
+    "flute_harmonics": [
+      1,
+      0.17,
+      0.05
+    ],
+    "flute_ramp_s": 0.018,
+    "flute_gain_angle_deg": [
+      -30,
+      -10,
+      -5,
+      5,
+      10,
+      30
+    ],
+    "flute_gain_db": [
+      0,
+      -20,
+      -70,
+      -70,
+      -20,
+      0
+    ],
+    "drop_gain_angle_deg": [
+      -10,
+      -5,
+      5,
+      10
+    ],
+    "drop_gain_db": [
+      -70,
+      0,
+      0,
+      -70
+    ],
+    "drop_max_abs_angle_deg": 10,
+    "drop_depth_m": [
+      1.5,
+      2,
+      3.5
+    ],
+    "drop_interval_s": [
+      0.5,
+      1,
+      2
+    ],
+    "drop_s": 0.08,
+    "drop_frequency_hz": 520,
+    "drop_chirp_coefficient": 3200,
+    "drop_decay_s": 0.02,
+    "drop_ramp_s": 0.002,
+    "pan_limit_deg": 90
+  },
+  "trial_cues": {
+    "enabled": true,
+    "peak": 0.06,
+    "ramp_s": 0.012,
+    "leading_silence_s": 0.025,
+    "trailing_silence_s": 0.05,
+    "between_cues_s": 0.25,
+    "ready": {
+      "frequencies_hz": [
+        660,
+        660
+      ],
+      "durations_s": [
+        0.12,
+        0.12
+      ],
+      "gap_s": 0.08
+    },
+    "goal_reached": {
+      "frequencies_hz": [
+        523.25,
+        659.25,
+        783.99
+      ],
+      "durations_s": [
+        0.12,
+        0.12,
+        0.32
+      ],
+      "gap_s": 0.07
+    }
+  }
+}

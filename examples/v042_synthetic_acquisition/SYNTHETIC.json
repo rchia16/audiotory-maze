@@ -1,0 +1,5 @@
+{
+  "synthetic": true,
+  "participant": "SYNTH",
+  "warning": "No human, EEG, PortAudio device or measured latency."
+}

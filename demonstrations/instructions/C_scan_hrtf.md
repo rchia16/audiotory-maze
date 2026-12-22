@@ -1,0 +1,1 @@
+A new sweep begins every half second. The tones use generic head-related filters to approximate the direction of each ray. The start represents left, the middle straight ahead, and the end right. High pitch means near; low pitch means farther away. Apparent direction may vary by listener. Listen for several sweeps before moving.

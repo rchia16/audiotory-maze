@@ -1,0 +1,32 @@
+{
+  "A_probe": {
+    "comfort": 4,
+    "intuitiveness": 4,
+    "confidence": 4,
+    "fatigue": 4
+  },
+  "B_liquid": {
+    "comfort": 4,
+    "intuitiveness": 4,
+    "confidence": 4,
+    "fatigue": 4
+  },
+  "C_scan": {
+    "comfort": 4,
+    "intuitiveness": 4,
+    "confidence": 4,
+    "fatigue": 4
+  },
+  "D_click_pop": {
+    "comfort": 4,
+    "intuitiveness": 4,
+    "confidence": 4,
+    "fatigue": 4
+  },
+  "E_path_control": {
+    "comfort": 4,
+    "intuitiveness": 4,
+    "confidence": 4,
+    "fatigue": 4
+  }
+}

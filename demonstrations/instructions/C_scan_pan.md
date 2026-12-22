@@ -1,0 +1,1 @@
+A new sweep begins every half second. The tones move from left ear to right ear. The start represents left, the middle straight ahead, and the end right. High pitch means near; low pitch means farther away. High, low, high can mean nearby side walls with more room ahead. Listen for several sweeps before moving.

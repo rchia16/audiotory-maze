@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "enabled": false,
+  "required": false,
+  "prefix": "AML",
+  "markers": true,
+  "pose": true,
+  "input": true,
+  "audio_events": true,
+  "audio_clock": true,
+  "spatial_observations": false,
+  "waveform": false,
+  "consumer_timeout_s": 120
+}

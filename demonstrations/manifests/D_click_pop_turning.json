@@ -1,0 +1,19 @@
+{
+  "mode": "D_click_pop",
+  "scene": "turning",
+  "samples": 504000,
+  "frames": 630,
+  "seed": 3114,
+  "fps": 60,
+  "files": {
+    "demonstrations/media/D_click_pop/turning.mp4": "e3c9869176fa44ba20063298848df9688ad8952dbf264476aa9f05e4b83846ad",
+    "demonstrations/media/D_click_pop/turning.wav": "10e49e40157ff7c306fb0a39eb72a9a4fab41062ad1355a819a6bcbf711c29c0",
+    "demonstrations/media/D_click_pop/turning_events.jsonl": "3650a7ca9a0429fba6bf3f6d5c8aa29b0a22aa284614c29d9190ae6d50a133cd",
+    "demonstrations/trajectories/turning.csv": "962b1b82e47f4a7a54b4518a48eefb818d91da5cd07a6d1a5cd90e2b404fc50c",
+    "maps/demonstration_maps.json": "4d3abade78f2020e7570344dfefa919ada99fc3b00a0e4657a5e2c8f7c231ad3",
+    "assets/hrtf/kemar.npz": "935a282393590e4dd35acfab9a585c89e80a335169105ec3ed33e664495ccc65",
+    "reference/v0.4.0/sound_design.py": "59de8fa9cfb1302aa351c520c8ecdc4b74d96f6f88ed8e7c9a8c11fe5794d795",
+    "reference/v0.4.0/default.json": "142782f16000ce05bca5a35a6f451026ff4b5aca23a58eecef4dbccd91143972"
+  },
+  "source_release": "0.4.0"
+}

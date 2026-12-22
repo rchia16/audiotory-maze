@@ -1,0 +1,6 @@
+kind,mode,participant,synthetic,index,visit
+brief,A_probe,SIM,True,0,SYNTHETIC_ONLY
+brief,B_liquid,SIM,True,27,SYNTHETIC_ONLY
+brief,E_path_control,SIM,True,54,SYNTHETIC_ONLY
+brief,C_scan,SIM,True,69,SYNTHETIC_ONLY
+brief,D_click_pop,SIM,True,96,SYNTHETIC_ONLY

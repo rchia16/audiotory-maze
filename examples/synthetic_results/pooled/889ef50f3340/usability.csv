@@ -1,0 +1,6 @@
+kind,mode,participant,synthetic,index,usability,visit
+usability,D_click_pop,SIM,True,126,4,SYNTHETIC_ONLY
+usability,E_path_control,SIM,True,129,4,SYNTHETIC_ONLY
+usability,C_scan,SIM,True,132,4,SYNTHETIC_ONLY
+usability,A_probe,SIM,True,135,4,SYNTHETIC_ONLY
+usability,B_liquid,SIM,True,138,4,SYNTHETIC_ONLY

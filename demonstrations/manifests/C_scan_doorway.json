@@ -1,0 +1,20 @@
+{
+  "mode": "C_scan",
+  "scene": "doorway",
+  "samples": 504000,
+  "frames": 630,
+  "seed": 3113,
+  "fps": 60,
+  "files": {
+    "demonstrations/media/C_scan/doorway.mp4": "d21b49225d53988eec2c6c921586e1e87f90161d93e0340ed7fa320f7da25f09",
+    "demonstrations/media/C_scan/doorway.wav": "135d33e601670c854d4a5dcc371611ba9dc9584b017f448f227b5b9044c6c362",
+    "demonstrations/media/C_scan/doorway_events.jsonl": "90569e53a3e369f6e2e63a0b4bce3a97e9f239feff57358e775adfe1c45d9566",
+    "demonstrations/trajectories/doorway.csv": "d1d6c4c170eecf54abeb63ad9d38766ecf85782832e4bfb238b5ce3c78ded77a",
+    "maps/demonstration_maps.json": "4d3abade78f2020e7570344dfefa919ada99fc3b00a0e4657a5e2c8f7c231ad3",
+    "assets/hrtf/kemar.npz": "935a282393590e4dd35acfab9a585c89e80a335169105ec3ed33e664495ccc65",
+    "reference/v0.4.0/sound_design.py": "59de8fa9cfb1302aa351c520c8ecdc4b74d96f6f88ed8e7c9a8c11fe5794d795",
+    "reference/v0.4.0/default.json": "142782f16000ce05bca5a35a6f451026ff4b5aca23a58eecef4dbccd91143972"
+  },
+  "source_release": "0.4.0",
+  "spatialisation": "centre"
+}

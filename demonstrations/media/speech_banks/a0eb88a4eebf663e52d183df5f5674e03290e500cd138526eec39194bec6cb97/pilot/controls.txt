@@ -1,0 +1,1 @@
+Left and right keys mean left and right, or first and second. After the ready sound, press space to begin. Wait for the response tone before answering. Escape stops the session.

@@ -1,0 +1,19 @@
+{
+  "mode": "B_liquid",
+  "scene": "doorway",
+  "samples": 504000,
+  "frames": 630,
+  "seed": 3113,
+  "fps": 60,
+  "files": {
+    "demonstrations/media/B_liquid/doorway.mp4": "6a11157ea2dae2db0735f7255f839ec275c679a0f6bfe8b0a7e5dec71ab7edb4",
+    "demonstrations/media/B_liquid/doorway.wav": "8240001b91330845bfdf3fb13600a72c70fcf7a76dad9e4cc95ba86ec6fdbda8",
+    "demonstrations/media/B_liquid/doorway_events.jsonl": "8fca3fdd76c5ce8a3e94ba2cb054b3b5e09333078d6680b3190cfc21443e66a2",
+    "demonstrations/trajectories/doorway.csv": "d1d6c4c170eecf54abeb63ad9d38766ecf85782832e4bfb238b5ce3c78ded77a",
+    "maps/demonstration_maps.json": "4d3abade78f2020e7570344dfefa919ada99fc3b00a0e4657a5e2c8f7c231ad3",
+    "assets/hrtf/kemar.npz": "935a282393590e4dd35acfab9a585c89e80a335169105ec3ed33e664495ccc65",
+    "reference/v0.4.0/sound_design.py": "59de8fa9cfb1302aa351c520c8ecdc4b74d96f6f88ed8e7c9a8c11fe5794d795",
+    "reference/v0.4.0/default.json": "142782f16000ce05bca5a35a6f451026ff4b5aca23a58eecef4dbccd91143972"
+  },
+  "source_release": "0.4.0"
+}

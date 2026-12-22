@@ -1,0 +1,42 @@
+{
+  "A_probe": {
+    "reference_rms": 0.03215347724534856,
+    "old_gain": 2.860352444542359,
+    "new_gain": 2.813141660096135,
+    "expected_peak": 0.1853210339388002,
+    "reference_seconds": 3.65,
+    "seed": 20261217
+  },
+  "B_liquid": {
+    "reference_rms": 0.032084005673125526,
+    "old_gain": 3148.0497413378953,
+    "new_gain": 3102.794417740135,
+    "expected_peak": 0.16379373956247403,
+    "reference_seconds": 3.65,
+    "seed": 20261217
+  },
+  "C_scan": {
+    "reference_rms": 0.031898924164580136,
+    "old_gain": 0.1372751356548628,
+    "new_gain": 0.13608675093186176,
+    "expected_peak": 0.09622785768722796,
+    "reference_seconds": 3.65,
+    "seed": 20261217
+  },
+  "D_click_pop": {
+    "reference_rms": 0.031650690134753696,
+    "old_gain": 0.008611273078740163,
+    "new_gain": 0.008603678582227322,
+    "expected_peak": 0.4089957805536322,
+    "reference_seconds": 3.65,
+    "seed": 20261217
+  },
+  "E_path_control": {
+    "reference_rms": 0.03159143465574923,
+    "old_gain": 0.10222370738715571,
+    "new_gain": 0.10232512379780853,
+    "expected_peak": 0.09269134105547304,
+    "reference_seconds": 3.65,
+    "seed": 20261217
+  }
+}

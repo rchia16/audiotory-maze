@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "pose_rate_hz": 100,
+  "queue_records": 4096,
+  "audio_queue_blocks": 256,
+  "record_final_audio": true,
+  "record_components": false,
+  "clock_anchor_interval_s": 5,
+  "maximum_pose_gap_s": 0.1
+}

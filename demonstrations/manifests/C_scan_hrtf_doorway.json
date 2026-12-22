@@ -1,0 +1,20 @@
+{
+  "mode": "C_scan",
+  "scene": "doorway",
+  "samples": 504000,
+  "frames": 630,
+  "source_release": "0.4.1",
+  "spatialisation": "hrtf",
+  "seed": 3113,
+  "fps": 60,
+  "files": {
+    "demonstrations/media/C_scan_hrtf/doorway.mp4": "8d600ad33ad09f6f0f9452947ffd555e01a76b167d9bcd55e75eb5f707cba4db",
+    "demonstrations/media/C_scan_hrtf/doorway.wav": "17e83417f9847fae701425802371a345bef1252602f66c6463fb56d574d09def",
+    "demonstrations/media/C_scan_hrtf/doorway_events.jsonl": "33af965a0a10c3c081a4f25bf0529a9743911d0bac755a4b8fc4e9fcbc2d0d09",
+    "demonstrations/trajectories/doorway.csv": "d1d6c4c170eecf54abeb63ad9d38766ecf85782832e4bfb238b5ce3c78ded77a",
+    "maps/demonstration_maps.json": "4d3abade78f2020e7570344dfefa919ada99fc3b00a0e4657a5e2c8f7c231ad3",
+    "assets/hrtf/kemar.npz": "935a282393590e4dd35acfab9a585c89e80a335169105ec3ed33e664495ccc65",
+    "reference/v0.4.1-edge/sound_design.py": "07aeb9e2ae8472fcd74ed62eb8cd532e4149514f57f0f3849d6b5fa3fc3b6b0c",
+    "reference/v0.4.1-edge/default.json": "2112a415d2aadf4a5f521d35edd333948a49b1bc21ebfd002d414321bd681614"
+  }
+}

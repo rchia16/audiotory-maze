@@ -1,0 +1,20 @@
+{
+  "mode": "C_scan",
+  "scene": "brief",
+  "samples": 1440000,
+  "frames": 1800,
+  "source_release": "0.4.1",
+  "spatialisation": "pan",
+  "seed": 3117,
+  "fps": 60,
+  "files": {
+    "demonstrations/media/C_scan_pan/brief.mp4": "9e32f95b4d59b36bb76928319c6c03cd57d2b911e8f9779e568b776cfc01ff8c",
+    "demonstrations/media/C_scan_pan/brief.wav": "49fec3cdaea9527f1e7982acf959a141c743b35b74c2deb49117374c2f442dc7",
+    "demonstrations/media/C_scan_pan/brief_events.jsonl": "d5ce1939d1a6c214b120098d0df899fd4fa30e5228e36b04fe05eb3063f340a6",
+    "demonstrations/trajectories/brief.csv": "b4a509fabc8d5fa19d4900236ec82aa6a33f782bcecb5e9d1c5db57788b68c9a",
+    "maps/demonstration_maps.json": "4d3abade78f2020e7570344dfefa919ada99fc3b00a0e4657a5e2c8f7c231ad3",
+    "assets/hrtf/kemar.npz": "935a282393590e4dd35acfab9a585c89e80a335169105ec3ed33e664495ccc65",
+    "reference/v0.4.1-edge/sound_design.py": "07aeb9e2ae8472fcd74ed62eb8cd532e4149514f57f0f3849d6b5fa3fc3b6b0c",
+    "reference/v0.4.1-edge/default.json": "2112a415d2aadf4a5f521d35edd333948a49b1bc21ebfd002d414321bd681614"
+  }
+}

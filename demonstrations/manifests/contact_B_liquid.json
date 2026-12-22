@@ -1,0 +1,22 @@
+{
+  "mode": "B_liquid",
+  "source_release": "0.4.1",
+  "scene": "L_maze_contact",
+  "samples": 513600,
+  "frames": 642,
+  "seed": 4101,
+  "contact_cues": 2,
+  "max_mixed_peak": 0.27679795026779175,
+  "files": {
+    "demonstrations/media/boundary_contact/B_liquid/L_maze.wav": "98bd48c17427c2775762f45367123562256b26dd43a31fd00b8ec09a0fd4c326",
+    "demonstrations/media/boundary_contact/B_liquid/trajectory.json": "a17c1c53a4c2dd682bb771ca49da45e7c3f7b0988ddfcd36a78cb93332e1aa1b",
+    "demonstrations/media/boundary_contact/B_liquid/L_maze.mp4": "acac880ef901e27053171652eff2c55cd1251158a1f006a0fc1e507b8546bb07",
+    "demonstrations/media/boundary_contact/B_liquid/L_maze_events.jsonl": "cbeb40671f9d5b7ba7cb3086fcceb2ea94bb6e3b9d9d4140d236ee77364c0d2d",
+    "demonstrations/media/boundary_contact/B_liquid/contact_log.json": "268a9951d25b80e1744f6e9da434b331360e8a153a15a84f1abec513b9f14298",
+    "contact_demo.py": "03858402b24d958bb3572ad40d14f95e9e2eb2a79d9b57bb317207490dcadc7d",
+    "collision_feedback.py": "32d436f4fe938eab5ffa7fede9a4e805502da7f3c939ec2789457f0d87a27063",
+    "assets/hrtf/kemar.npz": "935a282393590e4dd35acfab9a585c89e80a335169105ec3ed33e664495ccc65",
+    "reference/v0.4.1-edge/sound_design.py": "07aeb9e2ae8472fcd74ed62eb8cd532e4149514f57f0f3849d6b5fa3fc3b6b0c",
+    "reference/v0.4.1-edge/default.json": "2112a415d2aadf4a5f521d35edd333948a49b1bc21ebfd002d414321bd681614"
+  }
+}

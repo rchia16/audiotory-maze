@@ -1,0 +1,6 @@
+kind,mode,participant,synthetic,index,ease,confidence,effort,comfort,fatigue,visit
+ratings,A_probe,SIM,True,26,4,4,4,4,4,SYNTHETIC_ONLY
+ratings,B_liquid,SIM,True,53,4,4,4,4,4,SYNTHETIC_ONLY
+ratings,E_path_control,SIM,True,68,4,4,4,4,4,SYNTHETIC_ONLY
+ratings,C_scan,SIM,True,95,4,4,4,4,4,SYNTHETIC_ONLY
+ratings,D_click_pop,SIM,True,122,4,4,4,4,4,SYNTHETIC_ONLY

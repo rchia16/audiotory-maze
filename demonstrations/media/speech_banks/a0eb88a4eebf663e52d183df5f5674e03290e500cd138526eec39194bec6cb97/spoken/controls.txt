@@ -1,0 +1,1 @@
+Space starts each trial after the ready sound. Use up and down to move forward and back. Left and right turn. Escape stops the trial. In smooth mode hold and release. In discrete mode tap once per step. Listen for ready, then the rising goal chime.

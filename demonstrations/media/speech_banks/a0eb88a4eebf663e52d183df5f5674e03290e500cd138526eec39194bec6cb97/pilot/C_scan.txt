@@ -1,0 +1,1 @@
+A sweep repeats every half second. The start represents left, the middle straight ahead and the end right. Both ears hear the same sound. Higher pitch means nearer surfaces. Lower pitch means farther away.

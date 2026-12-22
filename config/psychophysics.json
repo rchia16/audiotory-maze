@@ -1,0 +1,7 @@
+{
+ "interval_s":3.5,"gap_s":0.5,"response_s":5,"iti_s":[0.75,1.25],
+ "repetitions":2,
+ "levels":{"side":[0.4,0.25,0.1],"width":[1,0.6,0.3],"depth":[1,0.6,0.3],"opening":[30,20,10]},
+ "width_centres_m":[1.85,2.15],"depth_centres_m":[2.1,2.3],
+ "qc_seeds":[53,77,95]
+}

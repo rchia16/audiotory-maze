@@ -1,0 +1,1 @@
+A sweep repeats every half second. The sound is filtered to approximate the sampled bearing using generic head-related filters. The start is left, the middle ahead, and the end right. Apparent direction varies by listener. Higher pitch means nearer surfaces. Lower pitch means farther away.

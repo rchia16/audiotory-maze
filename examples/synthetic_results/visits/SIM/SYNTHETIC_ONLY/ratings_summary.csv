@@ -1,0 +1,6 @@
+mode,ease,confidence,effort,comfort,fatigue
+A_probe,4,4,4,4,4
+B_liquid,4,4,4,4,4
+E_path_control,4,4,4,4,4
+C_scan,4,4,4,4,4
+D_click_pop,4,4,4,4,4

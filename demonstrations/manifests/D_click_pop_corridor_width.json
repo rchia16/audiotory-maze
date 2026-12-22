@@ -1,0 +1,19 @@
+{
+  "mode": "D_click_pop",
+  "scene": "corridor_width",
+  "samples": 504000,
+  "frames": 630,
+  "seed": 3111,
+  "fps": 60,
+  "files": {
+    "demonstrations/media/D_click_pop/corridor_width.mp4": "f3c7a4a5d2ffdf6f3285c2160636978ff235dba7e56b18912a5cc284ae78460f",
+    "demonstrations/media/D_click_pop/corridor_width.wav": "5c382f71c37ae07cdf38fe02c90d3d50c4cc365e28e320f2144f0d148112034f",
+    "demonstrations/media/D_click_pop/corridor_width_events.jsonl": "2c60fec7596590fd32a562cbeb6694c0d61493a3e89ab5c66706df89ab5fa892",
+    "demonstrations/trajectories/corridor_width.csv": "c27092da0766fe6887b2f1edaee1b81c39bc68e707aaf0b9beeb2aeaf5eec691",
+    "maps/demonstration_maps.json": "4d3abade78f2020e7570344dfefa919ada99fc3b00a0e4657a5e2c8f7c231ad3",
+    "assets/hrtf/kemar.npz": "935a282393590e4dd35acfab9a585c89e80a335169105ec3ed33e664495ccc65",
+    "reference/v0.4.0/sound_design.py": "59de8fa9cfb1302aa351c520c8ecdc4b74d96f6f88ed8e7c9a8c11fe5794d795",
+    "reference/v0.4.0/default.json": "142782f16000ce05bca5a35a6f451026ff4b5aca23a58eecef4dbccd91143972"
+  },
+  "source_release": "0.4.0"
+}

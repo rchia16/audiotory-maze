@@ -1,0 +1,1 @@
+A short knock means your movement was blocked. Release the movement key, turn or move away. The knock is not a direction cue.

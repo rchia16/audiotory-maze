@@ -1,0 +1,19 @@
+{
+  "mode": "E_path_control",
+  "scene": "L_maze",
+  "samples": 2160000,
+  "frames": 2700,
+  "seed": 3116,
+  "fps": 60,
+  "files": {
+    "demonstrations/media/E_path_control/L_maze.mp4": "a435d4cdcbab295f5a38074c91530846ec77cefad6142f7eb772e76ea7a61745",
+    "demonstrations/media/E_path_control/L_maze.wav": "d6e49415abf237ae4aef6c8358f22743115771c883468e206c24faab404e1d2c",
+    "demonstrations/media/E_path_control/L_maze_events.jsonl": "3e8dac276449061c1aed3e3bacf19cf4c7585e2fb6adf885638df4164069dccb",
+    "demonstrations/trajectories/L_maze.csv": "41f32b7b2556d4fcb29ac03ea21924e6baf70d20686f9fa457022a24399bd9fa",
+    "maps/demonstration_maps.json": "4d3abade78f2020e7570344dfefa919ada99fc3b00a0e4657a5e2c8f7c231ad3",
+    "assets/hrtf/kemar.npz": "935a282393590e4dd35acfab9a585c89e80a335169105ec3ed33e664495ccc65",
+    "reference/v0.4.0/sound_design.py": "59de8fa9cfb1302aa351c520c8ecdc4b74d96f6f88ed8e7c9a8c11fe5794d795",
+    "reference/v0.4.0/default.json": "142782f16000ce05bca5a35a6f451026ff4b5aca23a58eecef4dbccd91143972"
+  },
+  "source_release": "0.4.0"
+}

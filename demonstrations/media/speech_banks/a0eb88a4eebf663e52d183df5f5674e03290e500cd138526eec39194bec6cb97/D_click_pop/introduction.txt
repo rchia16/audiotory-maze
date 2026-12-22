@@ -1,0 +1,1 @@
+Each click takes a snapshot. Early pops mean nearby surfaces, later pops mean more distance. Listen for which ear hears the stronger return. Many pops may overlap. Surfaces beyond three metres give no return. Pause after turning and listen for the next click.
