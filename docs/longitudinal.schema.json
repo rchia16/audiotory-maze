@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AudioMaze shared comparison manifest v1.0",
+  "type": "object",
+  "required": ["schema_version","manifest_hash","scoring_hash","study_hash",
+               "seed","sequence","stage","arm","gain","trials"],
+  "properties": {
+    "schema_version": {"const": "AudioMaze-longitudinal-1.0"},
+    "manifest_hash": {"$ref":"#/$defs/hash"},
+    "scoring_hash": {"$ref":"#/$defs/hash"},
+    "study_hash": {"$ref":"#/$defs/hash"},
+    "seed": {"type":"integer"},
+    "sequence": {"type":"integer","minimum":0},
+    "stage": {"type":"string"},
+    "arm": {"enum":["spatial","comparison"]},
+    "gain": {"enum":[0.5,0.75,1]},
+    "trials": {"type":"array","items":{"$ref":"#/$defs/trial"}}
+  },
+  "$defs": {
+    "hash": {"type":"string","pattern":"^[a-f0-9]{64}$"},
+    "trial": {
+      "type":"object",
+      "required":["schema_version","study_hash","episode_id","seed",
+        "parent_id","variant_id","family","split","pair_id","probe_id",
+        "subtype","exposure_index","first_exposure","phase","stage","visit",
+        "resource_role","human_load","model_budget","task","duration_s",
+        "training_dose_s","response_window_s","sensory","scoring"],
+      "properties":{
+        "probe_id":{"enum":[null,"FLEX0","FLEX1","FLEX2","FLEX3","FLEX4",
+                            "FLEX5","FLEX6","FLEX7","FLEX8"]},
+        "human_load":{"enum":[null,"NAV","DUAL_LOW","DUAL_HIGH","MEM_LOW","MEM_HIGH"]},
+        "model_budget":{"type":"null"},
+        "resource_role":{"enum":[null,"R","H"]},
+        "first_exposure":{"type":"boolean"},
+        "exposure_index":{"type":"integer","minimum":0},
+        "duration_s":{"type":["number","null"]},
+        "study_hash":{"$ref":"#/$defs/hash"},
+        "sensory":{"type":"object","required":["audio_protocol",
+                   "scan_spatialisation","range_m","scan_s","gain","contact",
+                   "sample_rate_hz","guidance","goal_cue","renderer_version"],
+                   "properties":{"guidance":{"const":false},"goal_cue":{"const":false}}},
+        "geometry":{"type":"object","required":["units","axes","origin_m","heading",
+          "before","after","start_pose","goal_m","tolerance_m","body_radius_m",
+          "trigger","anchor_x_m","gates"]},
+        "dynamics":{"type":"object","required":["movement_mode","collision",
+          "clock","speed_m_s","rotation_deg_s","step_m","turn_deg","timeout_s","events"]}
+      },
+      "if":{"properties":{"task":{"const":"segment"}}},
+      "then":{"required":["geometry","dynamics","template","opportunity_id"],
+              "properties":{"scoring":{"type":"object","required":["valid_actions",
+                "branch_utility","path_costs_m","optimal_path_m","method",
+                "expected_event_x_m","correction_sign","thresholds"]}}}
+    }
+  }
+}

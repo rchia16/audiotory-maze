@@ -1,0 +1,3183 @@
+{
+  "schema_version": "AudioMaze-longitudinal-1.0",
+  "study_hash": "85cd5dc1518d1a72473077cc534cbd68535281dd61a8446dc583e31942eab572",
+  "scoring_hash": "f596ad3b54fc9af1745afa4993dd3e4b93cb3887828cc7ba0fb75461d7896784",
+  "seed": 20261227,
+  "sequence": 0,
+  "arm": "spatial",
+  "stage": "early",
+  "gain": 0.5,
+  "trials": [
+    {
+      "schema_version": "AudioMaze-longitudinal-1.0",
+      "study_hash": "85cd5dc1518d1a72473077cc534cbd68535281dd61a8446dc583e31942eab572",
+      "episode_id": "list0-early-041",
+      "planned_order": 41,
+      "visit": "early",
+      "stage": "early",
+      "seed": 20261227041,
+      "arm": "spatial",
+      "phase": "first_exposure",
+      "resource_role": "R",
+      "human_load": "NAV",
+      "model_budget": null,
+      "training_dose_s": null,
+      "digits": "",
+      "list_seed": null,
+      "list_id": null,
+      "response_window_s": 1,
+      "recall_window_s": null,
+      "parent_id": "corridor--1",
+      "family": "corridor",
+      "variant_id": "18c2e51ba6e27315",
+      "pair_id": "early-NAV-1",
+      "probe_id": "FLEX1",
+      "subtype": "narrow",
+      "split": "study_test",
+      "feedback": false,
+      "mapping": "identity",
+      "duration_s": 12,
+      "scoring": {
+        "valid_actions": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "branch_utility": null,
+        "path_costs_m": {
+          "through": 3.4
+        },
+        "optimal_path_m": 3.4,
+        "method": "restricted swept path library v1",
+        "expected_event_x_m": 1.65,
+        "correction_sign": 0,
+        "thresholds": {
+          "scan_rad": 0.35,
+          "pause_s": 0.5,
+          "correction_m": 0.08,
+          "sustain_s": 0.1,
+          "debounce_s": 0.15,
+          "margin_m": 0.09
+        }
+      },
+      "sensory": {
+        "audio_protocol": "C",
+        "scan_spatialisation": "pan",
+        "range_m": [
+          0.4,
+          3.5
+        ],
+        "scan_s": 0.5,
+        "sample_rate_hz": 48000,
+        "gain": 0.5,
+        "guidance": false,
+        "goal_cue": false,
+        "renderer_version": "0.4.2",
+        "contact": {
+          "enabled": true,
+          "duration_s": 0.1,
+          "peak": 0.18,
+          "spatial_gain": 0.75,
+          "cooldown_s": 0.25,
+          "attack_s": 0.002,
+          "decay_s": 0.024,
+          "frequencies_hz": [
+            310,
+            830,
+            1470
+          ],
+          "amplitudes": [
+            1,
+            0.48,
+            0.24
+          ],
+          "noise_gain": 0.18,
+          "noise_decay_s": 0.007,
+          "seed": 4101
+        }
+      },
+      "exposure_index": 0,
+      "first_exposure": true,
+      "task": "segment",
+      "template": "FLEX1",
+      "opportunity_id": "early-NAV--1",
+      "geometry": {
+        "units": "m",
+        "axes": "+x forward, +y left",
+        "origin_m": [
+          0,
+          0
+        ],
+        "heading": "rad CCW positive",
+        "before": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              -0.5,
+              -1.35
+            ]
+          ],
+          "obstacles": [],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "after": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              1.35
+            ],
+            [
+              1.65,
+              1.35
+            ],
+            [
+              1.65,
+              0.61
+            ],
+            [
+              2.1,
+              0.61
+            ],
+            [
+              2.1,
+              1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              2.1,
+              -1.35
+            ],
+            [
+              2.1,
+              -0.61
+            ],
+            [
+              1.65,
+              -0.61
+            ],
+            [
+              1.65,
+              -1.35
+            ],
+            [
+              -0.5,
+              -1.35
+            ]
+          ],
+          "obstacles": [],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "start_pose": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "goal_m": [
+          3.75,
+          0.0
+        ],
+        "tolerance_m": 0.35,
+        "body_radius_m": 0.15,
+        "trigger": "static",
+        "anchor_x_m": 0.75,
+        "gates": [
+          {
+            "x_m": 1.85,
+            "min_y_m": -2,
+            "max_y_m": 2,
+            "name": "through"
+          }
+        ]
+      },
+      "dynamics": {
+        "step_m": 0.25,
+        "turn_deg": 30,
+        "body_radius_m": 0.15,
+        "goal_radius_m": 0.35,
+        "endpoint_inset_m": 0.35,
+        "timeout_s": 12,
+        "feedback": false,
+        "movement_mode": "smooth",
+        "speed_m_s": 0.6,
+        "rotation_deg_s": 60.0,
+        "max_step_s": 0.01,
+        "max_gap_s": 0.1,
+        "collision": "reject swept disc",
+        "clock": "monotonic_ns",
+        "events": []
+      }
+    },
+    {
+      "schema_version": "AudioMaze-longitudinal-1.0",
+      "study_hash": "85cd5dc1518d1a72473077cc534cbd68535281dd61a8446dc583e31942eab572",
+      "episode_id": "list0-early-042",
+      "planned_order": 42,
+      "visit": "early",
+      "stage": "early",
+      "seed": 20261227042,
+      "arm": "spatial",
+      "phase": "first_exposure",
+      "resource_role": "R",
+      "human_load": "NAV",
+      "model_budget": null,
+      "training_dose_s": null,
+      "digits": "",
+      "list_seed": null,
+      "list_id": null,
+      "response_window_s": 1,
+      "recall_window_s": null,
+      "parent_id": "corridor-1",
+      "family": "corridor",
+      "variant_id": "f51e8e0d4db35a40",
+      "pair_id": "early-NAV-2",
+      "probe_id": "FLEX2",
+      "subtype": "shift",
+      "split": "study_test",
+      "feedback": false,
+      "mapping": "identity",
+      "duration_s": 12,
+      "scoring": {
+        "valid_actions": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "branch_utility": null,
+        "path_costs_m": {
+          "through": 3.480584
+        },
+        "optimal_path_m": 3.480584,
+        "method": "restricted swept path library v1",
+        "expected_event_x_m": 1.65,
+        "correction_sign": 1,
+        "thresholds": {
+          "scan_rad": 0.35,
+          "pause_s": 0.5,
+          "correction_m": 0.08,
+          "sustain_s": 0.1,
+          "debounce_s": 0.15,
+          "margin_m": 0.09
+        }
+      },
+      "sensory": {
+        "audio_protocol": "C",
+        "scan_spatialisation": "pan",
+        "range_m": [
+          0.4,
+          3.5
+        ],
+        "scan_s": 0.5,
+        "sample_rate_hz": 48000,
+        "gain": 0.5,
+        "guidance": false,
+        "goal_cue": false,
+        "renderer_version": "0.4.2",
+        "contact": {
+          "enabled": true,
+          "duration_s": 0.1,
+          "peak": 0.18,
+          "spatial_gain": 0.75,
+          "cooldown_s": 0.25,
+          "attack_s": 0.002,
+          "decay_s": 0.024,
+          "frequencies_hz": [
+            310,
+            830,
+            1470
+          ],
+          "amplitudes": [
+            1,
+            0.48,
+            0.24
+          ],
+          "noise_gain": 0.18,
+          "noise_decay_s": 0.007,
+          "seed": 4101
+        }
+      },
+      "exposure_index": 0,
+      "first_exposure": true,
+      "task": "segment",
+      "template": "FLEX2",
+      "opportunity_id": "early-NAV-1",
+      "geometry": {
+        "units": "m",
+        "axes": "+x forward, +y left",
+        "origin_m": [
+          0,
+          0
+        ],
+        "heading": "rad CCW positive",
+        "before": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              -1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              -0.5,
+              1.35
+            ]
+          ],
+          "obstacles": [],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "after": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              -1.35
+            ],
+            [
+              1.65,
+              -1.35
+            ],
+            [
+              1.65,
+              0.18000000000000002
+            ],
+            [
+              2.1,
+              0.18000000000000002
+            ],
+            [
+              2.1,
+              -1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              -0.5,
+              1.35
+            ]
+          ],
+          "obstacles": [],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "start_pose": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "goal_m": [
+          3.75,
+          0.0
+        ],
+        "tolerance_m": 0.35,
+        "body_radius_m": 0.15,
+        "trigger": "static",
+        "anchor_x_m": 0.75,
+        "gates": [
+          {
+            "x_m": 1.85,
+            "min_y_m": -2,
+            "max_y_m": 2,
+            "name": "through"
+          }
+        ]
+      },
+      "dynamics": {
+        "step_m": 0.25,
+        "turn_deg": 30,
+        "body_radius_m": 0.15,
+        "goal_radius_m": 0.35,
+        "endpoint_inset_m": 0.35,
+        "timeout_s": 12,
+        "feedback": false,
+        "movement_mode": "smooth",
+        "speed_m_s": 0.6,
+        "rotation_deg_s": 60.0,
+        "max_step_s": 0.01,
+        "max_gap_s": 0.1,
+        "collision": "reject swept disc",
+        "clock": "monotonic_ns",
+        "events": []
+      }
+    },
+    {
+      "schema_version": "AudioMaze-longitudinal-1.0",
+      "study_hash": "85cd5dc1518d1a72473077cc534cbd68535281dd61a8446dc583e31942eab572",
+      "episode_id": "list0-early-043",
+      "planned_order": 43,
+      "visit": "early",
+      "stage": "early",
+      "seed": 20261227043,
+      "arm": "spatial",
+      "phase": "first_exposure",
+      "resource_role": "R",
+      "human_load": "NAV",
+      "model_budget": null,
+      "training_dose_s": null,
+      "digits": "",
+      "list_seed": null,
+      "list_id": null,
+      "response_window_s": 1,
+      "recall_window_s": null,
+      "parent_id": "branch--1",
+      "family": "branch",
+      "variant_id": "14cf9ff2be92272e",
+      "pair_id": "early-NAV-8",
+      "probe_id": "FLEX0",
+      "subtype": "unchanged",
+      "split": "study_test",
+      "feedback": false,
+      "mapping": "identity",
+      "duration_s": 12,
+      "scoring": {
+        "valid_actions": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "branch_utility": "old",
+        "path_costs_m": {
+          "old": 3.689757
+        },
+        "optimal_path_m": 3.689757,
+        "method": "restricted swept path library v1",
+        "expected_event_x_m": 1.65,
+        "correction_sign": 0,
+        "thresholds": {
+          "scan_rad": 0.35,
+          "pause_s": 0.5,
+          "correction_m": 0.08,
+          "sustain_s": 0.1,
+          "debounce_s": 0.15,
+          "margin_m": 0.09
+        }
+      },
+      "sensory": {
+        "audio_protocol": "C",
+        "scan_spatialisation": "pan",
+        "range_m": [
+          0.4,
+          3.5
+        ],
+        "scan_s": 0.5,
+        "sample_rate_hz": 48000,
+        "gain": 0.5,
+        "guidance": false,
+        "goal_cue": false,
+        "renderer_version": "0.4.2",
+        "contact": {
+          "enabled": true,
+          "duration_s": 0.1,
+          "peak": 0.18,
+          "spatial_gain": 0.75,
+          "cooldown_s": 0.25,
+          "attack_s": 0.002,
+          "decay_s": 0.024,
+          "frequencies_hz": [
+            310,
+            830,
+            1470
+          ],
+          "amplitudes": [
+            1,
+            0.48,
+            0.24
+          ],
+          "noise_gain": 0.18,
+          "noise_decay_s": 0.007,
+          "seed": 4101
+        }
+      },
+      "exposure_index": 0,
+      "first_exposure": true,
+      "task": "segment",
+      "template": "FLEX8",
+      "opportunity_id": "early-NAV--1",
+      "geometry": {
+        "units": "m",
+        "axes": "+x forward, +y left",
+        "origin_m": [
+          0,
+          0
+        ],
+        "heading": "rad CCW positive",
+        "before": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              -0.5,
+              -1.35
+            ]
+          ],
+          "obstacles": [
+            [
+              [
+                1.65,
+                0.52
+              ],
+              [
+                2.1,
+                0.52
+              ],
+              [
+                2.1,
+                -1.31
+              ],
+              [
+                1.8,
+                -1.31
+              ],
+              [
+                1.8,
+                -0.06
+              ],
+              [
+                1.65,
+                -0.06
+              ]
+            ]
+          ],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "after": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              -0.5,
+              -1.35
+            ]
+          ],
+          "obstacles": [
+            [
+              [
+                1.65,
+                0.52
+              ],
+              [
+                2.1,
+                0.52
+              ],
+              [
+                2.1,
+                -1.31
+              ],
+              [
+                1.8,
+                -1.31
+              ],
+              [
+                1.8,
+                -0.06
+              ],
+              [
+                1.65,
+                -0.06
+              ]
+            ]
+          ],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "start_pose": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "goal_m": [
+          3.75,
+          0.0
+        ],
+        "tolerance_m": 0.35,
+        "body_radius_m": 0.15,
+        "trigger": "static",
+        "anchor_x_m": 0.75,
+        "gates": [
+          {
+            "x_m": 1.85,
+            "min_y_m": -1.35,
+            "max_y_m": 0,
+            "name": "new"
+          },
+          {
+            "x_m": 1.85,
+            "min_y_m": 0,
+            "max_y_m": 1.35,
+            "name": "old"
+          }
+        ]
+      },
+      "dynamics": {
+        "step_m": 0.25,
+        "turn_deg": 30,
+        "body_radius_m": 0.15,
+        "goal_radius_m": 0.35,
+        "endpoint_inset_m": 0.35,
+        "timeout_s": 12,
+        "feedback": false,
+        "movement_mode": "smooth",
+        "speed_m_s": 0.6,
+        "rotation_deg_s": 60.0,
+        "max_step_s": 0.01,
+        "max_gap_s": 0.1,
+        "collision": "reject swept disc",
+        "clock": "monotonic_ns",
+        "events": []
+      }
+    },
+    {
+      "schema_version": "AudioMaze-longitudinal-1.0",
+      "study_hash": "85cd5dc1518d1a72473077cc534cbd68535281dd61a8446dc583e31942eab572",
+      "episode_id": "list0-early-044",
+      "planned_order": 44,
+      "visit": "early",
+      "stage": "early",
+      "seed": 20261227044,
+      "arm": "spatial",
+      "phase": "first_exposure",
+      "resource_role": "R",
+      "human_load": "NAV",
+      "model_budget": null,
+      "training_dose_s": null,
+      "digits": "",
+      "list_seed": null,
+      "list_id": null,
+      "response_window_s": 1,
+      "recall_window_s": null,
+      "parent_id": "corridor--1",
+      "family": "corridor",
+      "variant_id": "91661bae83b25b90",
+      "pair_id": "early-NAV-5",
+      "probe_id": "FLEX5",
+      "subtype": "bend",
+      "split": "study_test",
+      "feedback": false,
+      "mapping": "identity",
+      "duration_s": 12,
+      "scoring": {
+        "valid_actions": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "branch_utility": null,
+        "path_costs_m": {
+          "through": 3.480584
+        },
+        "optimal_path_m": 3.480584,
+        "method": "restricted swept path library v1",
+        "expected_event_x_m": 1.0,
+        "correction_sign": -1,
+        "thresholds": {
+          "scan_rad": 0.35,
+          "pause_s": 0.5,
+          "correction_m": 0.08,
+          "sustain_s": 0.1,
+          "debounce_s": 0.15,
+          "margin_m": 0.09
+        }
+      },
+      "sensory": {
+        "audio_protocol": "C",
+        "scan_spatialisation": "pan",
+        "range_m": [
+          0.4,
+          3.5
+        ],
+        "scan_s": 0.5,
+        "sample_rate_hz": 48000,
+        "gain": 0.5,
+        "guidance": false,
+        "goal_cue": false,
+        "renderer_version": "0.4.2",
+        "contact": {
+          "enabled": true,
+          "duration_s": 0.1,
+          "peak": 0.18,
+          "spatial_gain": 0.75,
+          "cooldown_s": 0.25,
+          "attack_s": 0.002,
+          "decay_s": 0.024,
+          "frequencies_hz": [
+            310,
+            830,
+            1470
+          ],
+          "amplitudes": [
+            1,
+            0.48,
+            0.24
+          ],
+          "noise_gain": 0.18,
+          "noise_decay_s": 0.007,
+          "seed": 4101
+        }
+      },
+      "exposure_index": 0,
+      "first_exposure": true,
+      "task": "segment",
+      "template": "FLEX5",
+      "opportunity_id": "early-NAV--1",
+      "geometry": {
+        "units": "m",
+        "axes": "+x forward, +y left",
+        "origin_m": [
+          0,
+          0
+        ],
+        "heading": "rad CCW positive",
+        "before": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              -0.5,
+              -1.35
+            ]
+          ],
+          "obstacles": [],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "after": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              1.35
+            ],
+            [
+              1,
+              1.35
+            ],
+            [
+              2,
+              -0.19
+            ],
+            [
+              3,
+              1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              2,
+              -1.85
+            ],
+            [
+              1,
+              -1.35
+            ],
+            [
+              -0.5,
+              -1.35
+            ]
+          ],
+          "obstacles": [],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "start_pose": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "goal_m": [
+          3.75,
+          0.0
+        ],
+        "tolerance_m": 0.35,
+        "body_radius_m": 0.15,
+        "trigger": "static",
+        "anchor_x_m": 0.75,
+        "gates": [
+          {
+            "x_m": 1.85,
+            "min_y_m": -2,
+            "max_y_m": 2,
+            "name": "through"
+          }
+        ]
+      },
+      "dynamics": {
+        "step_m": 0.25,
+        "turn_deg": 30,
+        "body_radius_m": 0.15,
+        "goal_radius_m": 0.35,
+        "endpoint_inset_m": 0.35,
+        "timeout_s": 12,
+        "feedback": false,
+        "movement_mode": "smooth",
+        "speed_m_s": 0.6,
+        "rotation_deg_s": 60.0,
+        "max_step_s": 0.01,
+        "max_gap_s": 0.1,
+        "collision": "reject swept disc",
+        "clock": "monotonic_ns",
+        "events": []
+      }
+    },
+    {
+      "schema_version": "AudioMaze-longitudinal-1.0",
+      "study_hash": "85cd5dc1518d1a72473077cc534cbd68535281dd61a8446dc583e31942eab572",
+      "episode_id": "list0-early-045",
+      "planned_order": 45,
+      "visit": "early",
+      "stage": "early",
+      "seed": 20261227045,
+      "arm": "spatial",
+      "phase": "first_exposure",
+      "resource_role": "R",
+      "human_load": "NAV",
+      "model_budget": null,
+      "training_dose_s": null,
+      "digits": "",
+      "list_seed": null,
+      "list_id": null,
+      "response_window_s": 1,
+      "recall_window_s": null,
+      "parent_id": "corridor-1",
+      "family": "corridor",
+      "variant_id": "bb7f90883039274c",
+      "pair_id": "early-NAV-2",
+      "probe_id": "FLEX0",
+      "subtype": "unchanged",
+      "split": "study_test",
+      "feedback": false,
+      "mapping": "identity",
+      "duration_s": 12,
+      "scoring": {
+        "valid_actions": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "branch_utility": null,
+        "path_costs_m": {
+          "through": 3.4
+        },
+        "optimal_path_m": 3.4,
+        "method": "restricted swept path library v1",
+        "expected_event_x_m": 1.65,
+        "correction_sign": 0,
+        "thresholds": {
+          "scan_rad": 0.35,
+          "pause_s": 0.5,
+          "correction_m": 0.08,
+          "sustain_s": 0.1,
+          "debounce_s": 0.15,
+          "margin_m": 0.09
+        }
+      },
+      "sensory": {
+        "audio_protocol": "C",
+        "scan_spatialisation": "pan",
+        "range_m": [
+          0.4,
+          3.5
+        ],
+        "scan_s": 0.5,
+        "sample_rate_hz": 48000,
+        "gain": 0.5,
+        "guidance": false,
+        "goal_cue": false,
+        "renderer_version": "0.4.2",
+        "contact": {
+          "enabled": true,
+          "duration_s": 0.1,
+          "peak": 0.18,
+          "spatial_gain": 0.75,
+          "cooldown_s": 0.25,
+          "attack_s": 0.002,
+          "decay_s": 0.024,
+          "frequencies_hz": [
+            310,
+            830,
+            1470
+          ],
+          "amplitudes": [
+            1,
+            0.48,
+            0.24
+          ],
+          "noise_gain": 0.18,
+          "noise_decay_s": 0.007,
+          "seed": 4101
+        }
+      },
+      "exposure_index": 0,
+      "first_exposure": true,
+      "task": "segment",
+      "template": "FLEX2",
+      "opportunity_id": "early-NAV-1",
+      "geometry": {
+        "units": "m",
+        "axes": "+x forward, +y left",
+        "origin_m": [
+          0,
+          0
+        ],
+        "heading": "rad CCW positive",
+        "before": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              -1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              -0.5,
+              1.35
+            ]
+          ],
+          "obstacles": [],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "after": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              -1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              -0.5,
+              1.35
+            ]
+          ],
+          "obstacles": [],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "start_pose": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "goal_m": [
+          3.75,
+          0.0
+        ],
+        "tolerance_m": 0.35,
+        "body_radius_m": 0.15,
+        "trigger": "static",
+        "anchor_x_m": 0.75,
+        "gates": [
+          {
+            "x_m": 1.85,
+            "min_y_m": -2,
+            "max_y_m": 2,
+            "name": "through"
+          }
+        ]
+      },
+      "dynamics": {
+        "step_m": 0.25,
+        "turn_deg": 30,
+        "body_radius_m": 0.15,
+        "goal_radius_m": 0.35,
+        "endpoint_inset_m": 0.35,
+        "timeout_s": 12,
+        "feedback": false,
+        "movement_mode": "smooth",
+        "speed_m_s": 0.6,
+        "rotation_deg_s": 60.0,
+        "max_step_s": 0.01,
+        "max_gap_s": 0.1,
+        "collision": "reject swept disc",
+        "clock": "monotonic_ns",
+        "events": []
+      }
+    },
+    {
+      "schema_version": "AudioMaze-longitudinal-1.0",
+      "study_hash": "85cd5dc1518d1a72473077cc534cbd68535281dd61a8446dc583e31942eab572",
+      "episode_id": "list0-early-046",
+      "planned_order": 46,
+      "visit": "early",
+      "stage": "early",
+      "seed": 20261227046,
+      "arm": "spatial",
+      "phase": "first_exposure",
+      "resource_role": "R",
+      "human_load": "NAV",
+      "model_budget": null,
+      "training_dose_s": null,
+      "digits": "",
+      "list_seed": null,
+      "list_id": null,
+      "response_window_s": 1,
+      "recall_window_s": null,
+      "parent_id": "branch--1",
+      "family": "branch",
+      "variant_id": "42da250b218a0faa",
+      "pair_id": "early-NAV-7",
+      "probe_id": "FLEX7",
+      "subtype": "shortcut",
+      "split": "study_test",
+      "feedback": false,
+      "mapping": "identity",
+      "duration_s": 12,
+      "scoring": {
+        "valid_actions": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "branch_utility": "new",
+        "path_costs_m": {
+          "new": 3.441381,
+          "old": 3.689757
+        },
+        "optimal_path_m": 3.441381,
+        "method": "restricted swept path library v1",
+        "expected_event_x_m": 1.65,
+        "correction_sign": 0,
+        "thresholds": {
+          "scan_rad": 0.35,
+          "pause_s": 0.5,
+          "correction_m": 0.08,
+          "sustain_s": 0.1,
+          "debounce_s": 0.15,
+          "margin_m": 0.09
+        }
+      },
+      "sensory": {
+        "audio_protocol": "C",
+        "scan_spatialisation": "pan",
+        "range_m": [
+          0.4,
+          3.5
+        ],
+        "scan_s": 0.5,
+        "sample_rate_hz": 48000,
+        "gain": 0.5,
+        "guidance": false,
+        "goal_cue": false,
+        "renderer_version": "0.4.2",
+        "contact": {
+          "enabled": true,
+          "duration_s": 0.1,
+          "peak": 0.18,
+          "spatial_gain": 0.75,
+          "cooldown_s": 0.25,
+          "attack_s": 0.002,
+          "decay_s": 0.024,
+          "frequencies_hz": [
+            310,
+            830,
+            1470
+          ],
+          "amplitudes": [
+            1,
+            0.48,
+            0.24
+          ],
+          "noise_gain": 0.18,
+          "noise_decay_s": 0.007,
+          "seed": 4101
+        }
+      },
+      "exposure_index": 0,
+      "first_exposure": true,
+      "task": "segment",
+      "template": "FLEX7",
+      "opportunity_id": "early-NAV--1",
+      "geometry": {
+        "units": "m",
+        "axes": "+x forward, +y left",
+        "origin_m": [
+          0,
+          0
+        ],
+        "heading": "rad CCW positive",
+        "before": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              -0.5,
+              -1.35
+            ]
+          ],
+          "obstacles": [
+            [
+              [
+                1.65,
+                0.52
+              ],
+              [
+                2.1,
+                0.52
+              ],
+              [
+                2.1,
+                -1.31
+              ],
+              [
+                1.8,
+                -1.31
+              ],
+              [
+                1.8,
+                -0.06
+              ],
+              [
+                1.65,
+                -0.06
+              ]
+            ]
+          ],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "after": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              -0.5,
+              -1.35
+            ]
+          ],
+          "obstacles": [
+            [
+              [
+                1.65,
+                0.52
+              ],
+              [
+                2.1,
+                0.52
+              ],
+              [
+                2.1,
+                -0.09999999999999999
+              ],
+              [
+                1.8,
+                -0.09999999999999999
+              ],
+              [
+                1.8,
+                -0.06
+              ],
+              [
+                1.65,
+                -0.06
+              ]
+            ]
+          ],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "start_pose": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "goal_m": [
+          3.75,
+          0.0
+        ],
+        "tolerance_m": 0.35,
+        "body_radius_m": 0.15,
+        "trigger": "static",
+        "anchor_x_m": 0.75,
+        "gates": [
+          {
+            "x_m": 1.85,
+            "min_y_m": -1.35,
+            "max_y_m": 0,
+            "name": "new"
+          },
+          {
+            "x_m": 1.85,
+            "min_y_m": 0,
+            "max_y_m": 1.35,
+            "name": "old"
+          }
+        ]
+      },
+      "dynamics": {
+        "step_m": 0.25,
+        "turn_deg": 30,
+        "body_radius_m": 0.15,
+        "goal_radius_m": 0.35,
+        "endpoint_inset_m": 0.35,
+        "timeout_s": 12,
+        "feedback": false,
+        "movement_mode": "smooth",
+        "speed_m_s": 0.6,
+        "rotation_deg_s": 60.0,
+        "max_step_s": 0.01,
+        "max_gap_s": 0.1,
+        "collision": "reject swept disc",
+        "clock": "monotonic_ns",
+        "events": []
+      }
+    },
+    {
+      "schema_version": "AudioMaze-longitudinal-1.0",
+      "study_hash": "85cd5dc1518d1a72473077cc534cbd68535281dd61a8446dc583e31942eab572",
+      "episode_id": "list0-early-047",
+      "planned_order": 47,
+      "visit": "early",
+      "stage": "early",
+      "seed": 20261227047,
+      "arm": "spatial",
+      "phase": "first_exposure",
+      "resource_role": "R",
+      "human_load": "NAV",
+      "model_budget": null,
+      "training_dose_s": null,
+      "digits": "",
+      "list_seed": null,
+      "list_id": null,
+      "response_window_s": 1,
+      "recall_window_s": null,
+      "parent_id": "fork-1",
+      "family": "fork",
+      "variant_id": "092bdacd5c748e9f",
+      "pair_id": "early-NAV-6",
+      "probe_id": "FLEX6",
+      "subtype": "detour",
+      "split": "study_test",
+      "feedback": false,
+      "mapping": "identity",
+      "duration_s": 12,
+      "scoring": {
+        "valid_actions": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "branch_utility": "new",
+        "path_costs_m": {
+          "new": 3.710589
+        },
+        "optimal_path_m": 3.710589,
+        "method": "restricted swept path library v1",
+        "expected_event_x_m": 1.65,
+        "correction_sign": 1,
+        "thresholds": {
+          "scan_rad": 0.35,
+          "pause_s": 0.5,
+          "correction_m": 0.08,
+          "sustain_s": 0.1,
+          "debounce_s": 0.15,
+          "margin_m": 0.09
+        }
+      },
+      "sensory": {
+        "audio_protocol": "C",
+        "scan_spatialisation": "pan",
+        "range_m": [
+          0.4,
+          3.5
+        ],
+        "scan_s": 0.5,
+        "sample_rate_hz": 48000,
+        "gain": 0.5,
+        "guidance": false,
+        "goal_cue": false,
+        "renderer_version": "0.4.2",
+        "contact": {
+          "enabled": true,
+          "duration_s": 0.1,
+          "peak": 0.18,
+          "spatial_gain": 0.75,
+          "cooldown_s": 0.25,
+          "attack_s": 0.002,
+          "decay_s": 0.024,
+          "frequencies_hz": [
+            310,
+            830,
+            1470
+          ],
+          "amplitudes": [
+            1,
+            0.48,
+            0.24
+          ],
+          "noise_gain": 0.18,
+          "noise_decay_s": 0.007,
+          "seed": 4101
+        }
+      },
+      "exposure_index": 0,
+      "first_exposure": true,
+      "task": "segment",
+      "template": "FLEX6",
+      "opportunity_id": "early-NAV-1",
+      "geometry": {
+        "units": "m",
+        "axes": "+x forward, +y left",
+        "origin_m": [
+          0,
+          0
+        ],
+        "heading": "rad CCW positive",
+        "before": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              -1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              -0.5,
+              1.35
+            ]
+          ],
+          "obstacles": [
+            [
+              [
+                1.65,
+                -0.12
+              ],
+              [
+                2.1,
+                -0.12
+              ],
+              [
+                2.1,
+                0.55
+              ],
+              [
+                1.8,
+                0.55
+              ],
+              [
+                1.8,
+                0.06
+              ],
+              [
+                1.65,
+                0.06
+              ]
+            ]
+          ],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "after": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              -1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              -0.5,
+              1.35
+            ]
+          ],
+          "obstacles": [
+            [
+              [
+                1.65,
+                -1.3
+              ],
+              [
+                2.1,
+                -1.3
+              ],
+              [
+                2.1,
+                0.55
+              ],
+              [
+                1.8,
+                0.55
+              ],
+              [
+                1.8,
+                0.06
+              ],
+              [
+                1.65,
+                0.06
+              ]
+            ]
+          ],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "start_pose": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "goal_m": [
+          3.75,
+          0.0
+        ],
+        "tolerance_m": 0.35,
+        "body_radius_m": 0.15,
+        "trigger": "static",
+        "anchor_x_m": 0.75,
+        "gates": [
+          {
+            "x_m": 1.85,
+            "min_y_m": 0,
+            "max_y_m": 1.35,
+            "name": "new"
+          },
+          {
+            "x_m": 1.85,
+            "min_y_m": -1.35,
+            "max_y_m": 0,
+            "name": "old"
+          }
+        ]
+      },
+      "dynamics": {
+        "step_m": 0.25,
+        "turn_deg": 30,
+        "body_radius_m": 0.15,
+        "goal_radius_m": 0.35,
+        "endpoint_inset_m": 0.35,
+        "timeout_s": 12,
+        "feedback": false,
+        "movement_mode": "smooth",
+        "speed_m_s": 0.6,
+        "rotation_deg_s": 60.0,
+        "max_step_s": 0.01,
+        "max_gap_s": 0.1,
+        "collision": "reject swept disc",
+        "clock": "monotonic_ns",
+        "events": []
+      }
+    },
+    {
+      "schema_version": "AudioMaze-longitudinal-1.0",
+      "study_hash": "85cd5dc1518d1a72473077cc534cbd68535281dd61a8446dc583e31942eab572",
+      "episode_id": "list0-early-048",
+      "planned_order": 48,
+      "visit": "early",
+      "stage": "early",
+      "seed": 20261227048,
+      "arm": "spatial",
+      "phase": "first_exposure",
+      "resource_role": "R",
+      "human_load": "NAV",
+      "model_budget": null,
+      "training_dose_s": null,
+      "digits": "",
+      "list_seed": null,
+      "list_id": null,
+      "response_window_s": 1,
+      "recall_window_s": null,
+      "parent_id": "fork-1",
+      "family": "fork",
+      "variant_id": "751561e305e4c5bf",
+      "pair_id": "early-NAV-6",
+      "probe_id": "FLEX0",
+      "subtype": "unchanged",
+      "split": "study_test",
+      "feedback": false,
+      "mapping": "identity",
+      "duration_s": 12,
+      "scoring": {
+        "valid_actions": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "branch_utility": "old",
+        "path_costs_m": {
+          "old": 3.45,
+          "new": 3.710589
+        },
+        "optimal_path_m": 3.45,
+        "method": "restricted swept path library v1",
+        "expected_event_x_m": 1.65,
+        "correction_sign": 0,
+        "thresholds": {
+          "scan_rad": 0.35,
+          "pause_s": 0.5,
+          "correction_m": 0.08,
+          "sustain_s": 0.1,
+          "debounce_s": 0.15,
+          "margin_m": 0.09
+        }
+      },
+      "sensory": {
+        "audio_protocol": "C",
+        "scan_spatialisation": "pan",
+        "range_m": [
+          0.4,
+          3.5
+        ],
+        "scan_s": 0.5,
+        "sample_rate_hz": 48000,
+        "gain": 0.5,
+        "guidance": false,
+        "goal_cue": false,
+        "renderer_version": "0.4.2",
+        "contact": {
+          "enabled": true,
+          "duration_s": 0.1,
+          "peak": 0.18,
+          "spatial_gain": 0.75,
+          "cooldown_s": 0.25,
+          "attack_s": 0.002,
+          "decay_s": 0.024,
+          "frequencies_hz": [
+            310,
+            830,
+            1470
+          ],
+          "amplitudes": [
+            1,
+            0.48,
+            0.24
+          ],
+          "noise_gain": 0.18,
+          "noise_decay_s": 0.007,
+          "seed": 4101
+        }
+      },
+      "exposure_index": 0,
+      "first_exposure": true,
+      "task": "segment",
+      "template": "FLEX6",
+      "opportunity_id": "early-NAV-1",
+      "geometry": {
+        "units": "m",
+        "axes": "+x forward, +y left",
+        "origin_m": [
+          0,
+          0
+        ],
+        "heading": "rad CCW positive",
+        "before": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              -1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              -0.5,
+              1.35
+            ]
+          ],
+          "obstacles": [
+            [
+              [
+                1.65,
+                -0.12
+              ],
+              [
+                2.1,
+                -0.12
+              ],
+              [
+                2.1,
+                0.55
+              ],
+              [
+                1.8,
+                0.55
+              ],
+              [
+                1.8,
+                0.06
+              ],
+              [
+                1.65,
+                0.06
+              ]
+            ]
+          ],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "after": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              -1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              -0.5,
+              1.35
+            ]
+          ],
+          "obstacles": [
+            [
+              [
+                1.65,
+                -0.12
+              ],
+              [
+                2.1,
+                -0.12
+              ],
+              [
+                2.1,
+                0.55
+              ],
+              [
+                1.8,
+                0.55
+              ],
+              [
+                1.8,
+                0.06
+              ],
+              [
+                1.65,
+                0.06
+              ]
+            ]
+          ],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "start_pose": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "goal_m": [
+          3.75,
+          0.0
+        ],
+        "tolerance_m": 0.35,
+        "body_radius_m": 0.15,
+        "trigger": "static",
+        "anchor_x_m": 0.75,
+        "gates": [
+          {
+            "x_m": 1.85,
+            "min_y_m": 0,
+            "max_y_m": 1.35,
+            "name": "new"
+          },
+          {
+            "x_m": 1.85,
+            "min_y_m": -1.35,
+            "max_y_m": 0,
+            "name": "old"
+          }
+        ]
+      },
+      "dynamics": {
+        "step_m": 0.25,
+        "turn_deg": 30,
+        "body_radius_m": 0.15,
+        "goal_radius_m": 0.35,
+        "endpoint_inset_m": 0.35,
+        "timeout_s": 12,
+        "feedback": false,
+        "movement_mode": "smooth",
+        "speed_m_s": 0.6,
+        "rotation_deg_s": 60.0,
+        "max_step_s": 0.01,
+        "max_gap_s": 0.1,
+        "collision": "reject swept disc",
+        "clock": "monotonic_ns",
+        "events": []
+      }
+    },
+    {
+      "schema_version": "AudioMaze-longitudinal-1.0",
+      "study_hash": "85cd5dc1518d1a72473077cc534cbd68535281dd61a8446dc583e31942eab572",
+      "episode_id": "list0-early-049",
+      "planned_order": 49,
+      "visit": "early",
+      "stage": "early",
+      "seed": 20261227049,
+      "arm": "spatial",
+      "phase": "first_exposure",
+      "resource_role": "R",
+      "human_load": "NAV",
+      "model_budget": null,
+      "training_dose_s": null,
+      "digits": "",
+      "list_seed": null,
+      "list_id": null,
+      "response_window_s": 1,
+      "recall_window_s": null,
+      "parent_id": "branch--1",
+      "family": "branch",
+      "variant_id": "14cf9ff2be92272e",
+      "pair_id": "early-NAV-7",
+      "probe_id": "FLEX0",
+      "subtype": "unchanged",
+      "split": "study_test",
+      "feedback": false,
+      "mapping": "identity",
+      "duration_s": 12,
+      "scoring": {
+        "valid_actions": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "branch_utility": "old",
+        "path_costs_m": {
+          "old": 3.689757
+        },
+        "optimal_path_m": 3.689757,
+        "method": "restricted swept path library v1",
+        "expected_event_x_m": 1.65,
+        "correction_sign": 0,
+        "thresholds": {
+          "scan_rad": 0.35,
+          "pause_s": 0.5,
+          "correction_m": 0.08,
+          "sustain_s": 0.1,
+          "debounce_s": 0.15,
+          "margin_m": 0.09
+        }
+      },
+      "sensory": {
+        "audio_protocol": "C",
+        "scan_spatialisation": "pan",
+        "range_m": [
+          0.4,
+          3.5
+        ],
+        "scan_s": 0.5,
+        "sample_rate_hz": 48000,
+        "gain": 0.5,
+        "guidance": false,
+        "goal_cue": false,
+        "renderer_version": "0.4.2",
+        "contact": {
+          "enabled": true,
+          "duration_s": 0.1,
+          "peak": 0.18,
+          "spatial_gain": 0.75,
+          "cooldown_s": 0.25,
+          "attack_s": 0.002,
+          "decay_s": 0.024,
+          "frequencies_hz": [
+            310,
+            830,
+            1470
+          ],
+          "amplitudes": [
+            1,
+            0.48,
+            0.24
+          ],
+          "noise_gain": 0.18,
+          "noise_decay_s": 0.007,
+          "seed": 4101
+        }
+      },
+      "exposure_index": 0,
+      "first_exposure": true,
+      "task": "segment",
+      "template": "FLEX7",
+      "opportunity_id": "early-NAV--1",
+      "geometry": {
+        "units": "m",
+        "axes": "+x forward, +y left",
+        "origin_m": [
+          0,
+          0
+        ],
+        "heading": "rad CCW positive",
+        "before": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              -0.5,
+              -1.35
+            ]
+          ],
+          "obstacles": [
+            [
+              [
+                1.65,
+                0.52
+              ],
+              [
+                2.1,
+                0.52
+              ],
+              [
+                2.1,
+                -1.31
+              ],
+              [
+                1.8,
+                -1.31
+              ],
+              [
+                1.8,
+                -0.06
+              ],
+              [
+                1.65,
+                -0.06
+              ]
+            ]
+          ],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "after": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              -0.5,
+              -1.35
+            ]
+          ],
+          "obstacles": [
+            [
+              [
+                1.65,
+                0.52
+              ],
+              [
+                2.1,
+                0.52
+              ],
+              [
+                2.1,
+                -1.31
+              ],
+              [
+                1.8,
+                -1.31
+              ],
+              [
+                1.8,
+                -0.06
+              ],
+              [
+                1.65,
+                -0.06
+              ]
+            ]
+          ],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "start_pose": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "goal_m": [
+          3.75,
+          0.0
+        ],
+        "tolerance_m": 0.35,
+        "body_radius_m": 0.15,
+        "trigger": "static",
+        "anchor_x_m": 0.75,
+        "gates": [
+          {
+            "x_m": 1.85,
+            "min_y_m": -1.35,
+            "max_y_m": 0,
+            "name": "new"
+          },
+          {
+            "x_m": 1.85,
+            "min_y_m": 0,
+            "max_y_m": 1.35,
+            "name": "old"
+          }
+        ]
+      },
+      "dynamics": {
+        "step_m": 0.25,
+        "turn_deg": 30,
+        "body_radius_m": 0.15,
+        "goal_radius_m": 0.35,
+        "endpoint_inset_m": 0.35,
+        "timeout_s": 12,
+        "feedback": false,
+        "movement_mode": "smooth",
+        "speed_m_s": 0.6,
+        "rotation_deg_s": 60.0,
+        "max_step_s": 0.01,
+        "max_gap_s": 0.1,
+        "collision": "reject swept disc",
+        "clock": "monotonic_ns",
+        "events": []
+      }
+    },
+    {
+      "schema_version": "AudioMaze-longitudinal-1.0",
+      "study_hash": "85cd5dc1518d1a72473077cc534cbd68535281dd61a8446dc583e31942eab572",
+      "episode_id": "list0-early-050",
+      "planned_order": 50,
+      "visit": "early",
+      "stage": "early",
+      "seed": 20261227050,
+      "arm": "spatial",
+      "phase": "first_exposure",
+      "resource_role": "R",
+      "human_load": "NAV",
+      "model_budget": null,
+      "training_dose_s": null,
+      "digits": "",
+      "list_seed": null,
+      "list_id": null,
+      "response_window_s": 1,
+      "recall_window_s": null,
+      "parent_id": "corridor-1",
+      "family": "corridor",
+      "variant_id": "95991abb352a4a48",
+      "pair_id": "early-NAV-4",
+      "probe_id": "FLEX4",
+      "subtype": "obstacle",
+      "split": "study_test",
+      "feedback": false,
+      "mapping": "identity",
+      "duration_s": 12,
+      "scoring": {
+        "valid_actions": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "branch_utility": null,
+        "path_costs_m": {
+          "through": 3.469609
+        },
+        "optimal_path_m": 3.469609,
+        "method": "restricted swept path library v1",
+        "expected_event_x_m": 1.65,
+        "correction_sign": 1,
+        "thresholds": {
+          "scan_rad": 0.35,
+          "pause_s": 0.5,
+          "correction_m": 0.08,
+          "sustain_s": 0.1,
+          "debounce_s": 0.15,
+          "margin_m": 0.09
+        }
+      },
+      "sensory": {
+        "audio_protocol": "C",
+        "scan_spatialisation": "pan",
+        "range_m": [
+          0.4,
+          3.5
+        ],
+        "scan_s": 0.5,
+        "sample_rate_hz": 48000,
+        "gain": 0.5,
+        "guidance": false,
+        "goal_cue": false,
+        "renderer_version": "0.4.2",
+        "contact": {
+          "enabled": true,
+          "duration_s": 0.1,
+          "peak": 0.18,
+          "spatial_gain": 0.75,
+          "cooldown_s": 0.25,
+          "attack_s": 0.002,
+          "decay_s": 0.024,
+          "frequencies_hz": [
+            310,
+            830,
+            1470
+          ],
+          "amplitudes": [
+            1,
+            0.48,
+            0.24
+          ],
+          "noise_gain": 0.18,
+          "noise_decay_s": 0.007,
+          "seed": 4101
+        }
+      },
+      "exposure_index": 0,
+      "first_exposure": true,
+      "task": "segment",
+      "template": "FLEX4",
+      "opportunity_id": "early-NAV-1",
+      "geometry": {
+        "units": "m",
+        "axes": "+x forward, +y left",
+        "origin_m": [
+          0,
+          0
+        ],
+        "heading": "rad CCW positive",
+        "before": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              -1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              -0.5,
+              1.35
+            ]
+          ],
+          "obstacles": [],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "after": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              -1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              -0.5,
+              1.35
+            ]
+          ],
+          "obstacles": [
+            [
+              [
+                1.65,
+                -0.6
+              ],
+              [
+                2.1,
+                -0.6
+              ],
+              [
+                2.1,
+                0.16
+              ],
+              [
+                1.65,
+                0.16
+              ]
+            ]
+          ],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "start_pose": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "goal_m": [
+          3.75,
+          0.0
+        ],
+        "tolerance_m": 0.35,
+        "body_radius_m": 0.15,
+        "trigger": "static",
+        "anchor_x_m": 0.75,
+        "gates": [
+          {
+            "x_m": 1.85,
+            "min_y_m": -2,
+            "max_y_m": 2,
+            "name": "through"
+          }
+        ]
+      },
+      "dynamics": {
+        "step_m": 0.25,
+        "turn_deg": 30,
+        "body_radius_m": 0.15,
+        "goal_radius_m": 0.35,
+        "endpoint_inset_m": 0.35,
+        "timeout_s": 12,
+        "feedback": false,
+        "movement_mode": "smooth",
+        "speed_m_s": 0.6,
+        "rotation_deg_s": 60.0,
+        "max_step_s": 0.01,
+        "max_gap_s": 0.1,
+        "collision": "reject swept disc",
+        "clock": "monotonic_ns",
+        "events": []
+      }
+    },
+    {
+      "schema_version": "AudioMaze-longitudinal-1.0",
+      "study_hash": "85cd5dc1518d1a72473077cc534cbd68535281dd61a8446dc583e31942eab572",
+      "episode_id": "list0-early-051",
+      "planned_order": 51,
+      "visit": "early",
+      "stage": "early",
+      "seed": 20261227051,
+      "arm": "spatial",
+      "phase": "first_exposure",
+      "resource_role": "R",
+      "human_load": "NAV",
+      "model_budget": null,
+      "training_dose_s": null,
+      "digits": "",
+      "list_seed": null,
+      "list_id": null,
+      "response_window_s": 1,
+      "recall_window_s": null,
+      "parent_id": "corridor--1",
+      "family": "corridor",
+      "variant_id": "e05b8cd4daf9402b",
+      "pair_id": "early-NAV-3",
+      "probe_id": "FLEX3",
+      "subtype": "door",
+      "split": "study_test",
+      "feedback": false,
+      "mapping": "identity",
+      "duration_s": 12,
+      "scoring": {
+        "valid_actions": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "branch_utility": null,
+        "path_costs_m": {
+          "through": 3.433562
+        },
+        "optimal_path_m": 3.433562,
+        "method": "restricted swept path library v1",
+        "expected_event_x_m": 1.65,
+        "correction_sign": -1,
+        "thresholds": {
+          "scan_rad": 0.35,
+          "pause_s": 0.5,
+          "correction_m": 0.08,
+          "sustain_s": 0.1,
+          "debounce_s": 0.15,
+          "margin_m": 0.09
+        }
+      },
+      "sensory": {
+        "audio_protocol": "C",
+        "scan_spatialisation": "pan",
+        "range_m": [
+          0.4,
+          3.5
+        ],
+        "scan_s": 0.5,
+        "sample_rate_hz": 48000,
+        "gain": 0.5,
+        "guidance": false,
+        "goal_cue": false,
+        "renderer_version": "0.4.2",
+        "contact": {
+          "enabled": true,
+          "duration_s": 0.1,
+          "peak": 0.18,
+          "spatial_gain": 0.75,
+          "cooldown_s": 0.25,
+          "attack_s": 0.002,
+          "decay_s": 0.024,
+          "frequencies_hz": [
+            310,
+            830,
+            1470
+          ],
+          "amplitudes": [
+            1,
+            0.48,
+            0.24
+          ],
+          "noise_gain": 0.18,
+          "noise_decay_s": 0.007,
+          "seed": 4101
+        }
+      },
+      "exposure_index": 0,
+      "first_exposure": true,
+      "task": "segment",
+      "template": "FLEX3",
+      "opportunity_id": "early-NAV--1",
+      "geometry": {
+        "units": "m",
+        "axes": "+x forward, +y left",
+        "origin_m": [
+          0,
+          0
+        ],
+        "heading": "rad CCW positive",
+        "before": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              -0.5,
+              -1.35
+            ]
+          ],
+          "obstacles": [],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "after": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              1.35
+            ],
+            [
+              1.65,
+              1.35
+            ],
+            [
+              1.65,
+              -0.06999999999999999
+            ],
+            [
+              2.1,
+              -0.06999999999999999
+            ],
+            [
+              2.1,
+              1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              2.1,
+              -1.35
+            ],
+            [
+              2.1,
+              -0.86
+            ],
+            [
+              1.65,
+              -0.86
+            ],
+            [
+              1.65,
+              -1.35
+            ],
+            [
+              -0.5,
+              -1.35
+            ]
+          ],
+          "obstacles": [],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "start_pose": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "goal_m": [
+          3.75,
+          0.0
+        ],
+        "tolerance_m": 0.35,
+        "body_radius_m": 0.15,
+        "trigger": "static",
+        "anchor_x_m": 0.75,
+        "gates": [
+          {
+            "x_m": 1.85,
+            "min_y_m": -2,
+            "max_y_m": 2,
+            "name": "through"
+          }
+        ]
+      },
+      "dynamics": {
+        "step_m": 0.25,
+        "turn_deg": 30,
+        "body_radius_m": 0.15,
+        "goal_radius_m": 0.35,
+        "endpoint_inset_m": 0.35,
+        "timeout_s": 12,
+        "feedback": false,
+        "movement_mode": "smooth",
+        "speed_m_s": 0.6,
+        "rotation_deg_s": 60.0,
+        "max_step_s": 0.01,
+        "max_gap_s": 0.1,
+        "collision": "reject swept disc",
+        "clock": "monotonic_ns",
+        "events": []
+      }
+    },
+    {
+      "schema_version": "AudioMaze-longitudinal-1.0",
+      "study_hash": "85cd5dc1518d1a72473077cc534cbd68535281dd61a8446dc583e31942eab572",
+      "episode_id": "list0-early-052",
+      "planned_order": 52,
+      "visit": "early",
+      "stage": "early",
+      "seed": 20261227052,
+      "arm": "spatial",
+      "phase": "first_exposure",
+      "resource_role": "R",
+      "human_load": "NAV",
+      "model_budget": null,
+      "training_dose_s": null,
+      "digits": "",
+      "list_seed": null,
+      "list_id": null,
+      "response_window_s": 1,
+      "recall_window_s": null,
+      "parent_id": "branch--1",
+      "family": "branch",
+      "variant_id": "899d9fa22092b7c6",
+      "pair_id": "early-NAV-8",
+      "probe_id": "FLEX8",
+      "subtype": "long_branch",
+      "split": "study_test",
+      "feedback": false,
+      "mapping": "identity",
+      "duration_s": 12,
+      "scoring": {
+        "valid_actions": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "branch_utility": "old",
+        "path_costs_m": {
+          "new": 3.848188,
+          "old": 3.689757
+        },
+        "optimal_path_m": 3.689757,
+        "method": "restricted swept path library v1",
+        "expected_event_x_m": 1.65,
+        "correction_sign": 0,
+        "thresholds": {
+          "scan_rad": 0.35,
+          "pause_s": 0.5,
+          "correction_m": 0.08,
+          "sustain_s": 0.1,
+          "debounce_s": 0.15,
+          "margin_m": 0.09
+        }
+      },
+      "sensory": {
+        "audio_protocol": "C",
+        "scan_spatialisation": "pan",
+        "range_m": [
+          0.4,
+          3.5
+        ],
+        "scan_s": 0.5,
+        "sample_rate_hz": 48000,
+        "gain": 0.5,
+        "guidance": false,
+        "goal_cue": false,
+        "renderer_version": "0.4.2",
+        "contact": {
+          "enabled": true,
+          "duration_s": 0.1,
+          "peak": 0.18,
+          "spatial_gain": 0.75,
+          "cooldown_s": 0.25,
+          "attack_s": 0.002,
+          "decay_s": 0.024,
+          "frequencies_hz": [
+            310,
+            830,
+            1470
+          ],
+          "amplitudes": [
+            1,
+            0.48,
+            0.24
+          ],
+          "noise_gain": 0.18,
+          "noise_decay_s": 0.007,
+          "seed": 4101
+        }
+      },
+      "exposure_index": 0,
+      "first_exposure": true,
+      "task": "segment",
+      "template": "FLEX8",
+      "opportunity_id": "early-NAV--1",
+      "geometry": {
+        "units": "m",
+        "axes": "+x forward, +y left",
+        "origin_m": [
+          0,
+          0
+        ],
+        "heading": "rad CCW positive",
+        "before": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              -0.5,
+              -1.35
+            ]
+          ],
+          "obstacles": [
+            [
+              [
+                1.65,
+                0.52
+              ],
+              [
+                2.1,
+                0.52
+              ],
+              [
+                2.1,
+                -1.31
+              ],
+              [
+                1.8,
+                -1.31
+              ],
+              [
+                1.8,
+                -0.06
+              ],
+              [
+                1.65,
+                -0.06
+              ]
+            ]
+          ],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "after": {
+          "maze_id": "local",
+          "polygon": [
+            [
+              -0.5,
+              1.35
+            ],
+            [
+              4.3,
+              1.35
+            ],
+            [
+              4.3,
+              -1.35
+            ],
+            [
+              -0.5,
+              -1.35
+            ]
+          ],
+          "obstacles": [
+            [
+              [
+                1.65,
+                0.52
+              ],
+              [
+                2.1,
+                0.52
+              ],
+              [
+                2.1,
+                -0.7
+              ],
+              [
+                1.8,
+                -0.7
+              ],
+              [
+                1.8,
+                -0.06
+              ],
+              [
+                1.65,
+                -0.06
+              ]
+            ]
+          ],
+          "centerline": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.75,
+              0.0
+            ]
+          ],
+          "start": [
+            0.0,
+            0.0
+          ],
+          "goal": [
+            3.75,
+            0.0
+          ],
+          "heading_rad": 0.0
+        },
+        "start_pose": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "goal_m": [
+          3.75,
+          0.0
+        ],
+        "tolerance_m": 0.35,
+        "body_radius_m": 0.15,
+        "trigger": "static",
+        "anchor_x_m": 0.75,
+        "gates": [
+          {
+            "x_m": 1.85,
+            "min_y_m": -1.35,
+            "max_y_m": 0,
+            "name": "new"
+          },
+          {
+            "x_m": 1.85,
+            "min_y_m": 0,
+            "max_y_m": 1.35,
+            "name": "old"
+          }
+        ]
+      },
+      "dynamics": {
+        "step_m": 0.25,
+        "turn_deg": 30,
+        "body_radius_m": 0.15,
+        "goal_radius_m": 0.35,
+        "endpoint_inset_m": 0.35,
+        "timeout_s": 12,
+        "feedback": false,
+        "movement_mode": "smooth",
+        "speed_m_s": 0.6,
+        "rotation_deg_s": 60.0,
+        "max_step_s": 0.01,
+        "max_gap_s": 0.1,
+        "collision": "reject swept disc",
+        "clock": "monotonic_ns",
+        "events": []
+      }
+    }
+  ],
+  "manifest_hash": "cbc6d7e4ef84c6f05be65628d380d9c6a5592c462d3c9afc19965e421867d487"
+}

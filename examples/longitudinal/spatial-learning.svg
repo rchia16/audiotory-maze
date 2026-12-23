@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420">
+<rect width="920" height="420" fill="#fafafa"/>
+<g font-family="Helvetica, sans-serif" fill="#173649">
+<text x="55" y="38" font-size="22">Synthetic · Matched unchanged segments · spatial</text>
+<text x="55" y="67" font-size="15">Goal reached (%)</text>
+<path d="M80 348.0 h790" stroke="#cbd5db"/>
+<text x="24" y="353.0">0</text>
+<path d="M80 291.75 h790" stroke="#cbd5db"/>
+<text x="24" y="296.75">25</text>
+<path d="M80 235.5 h790" stroke="#cbd5db"/>
+<text x="24" y="240.5">50</text>
+<path d="M80 179.25 h790" stroke="#cbd5db"/>
+<text x="24" y="184.25">75</text>
+<path d="M80 123.0 h790" stroke="#cbd5db"/>
+<text x="24" y="128.0">100</text>
+<text x="105.0" y="384" text-anchor="middle">baseline</text>
+<text x="290.0" y="384" text-anchor="middle">early</text>
+<text x="475.0" y="384" text-anchor="middle">week1</text>
+<text x="660.0" y="384" text-anchor="middle">late</text>
+<text x="845.0" y="384" text-anchor="middle">retention</text>
+<text x="80" y="97" fill="#006b69">NAV</text>
+<circle cx="283.0" cy="123.0" r="3.5" fill="#006b69"/>
+<circle cx="653.0" cy="123.0" r="3.5" fill="#006b69"/>
+<text x="345" y="97" fill="#ab4220">DUAL_LOW</text>
+<text x="610" y="97" fill="#4c52a5">DUAL_HIGH</text>
+<circle cx="297.0" cy="123.0" r="3.5" fill="#4c52a5"/>
+<circle cx="667.0" cy="123.0" r="3.5" fill="#4c52a5"/>
+</g></svg>

@@ -1,0 +1,17 @@
+{
+  "description": "Synthetic successes per 100 starts, no participants",
+  "cells": ["FLEX0/R", "FLEX0/H", "FLEX2/R", "FLEX2/H"],
+  "early": [80, 50, 70, 25],
+  "late": [90, 80, 85, 70],
+  "expected_pp": {"A": 20, "F": 15, "early_I": 15, "late_I": 5, "J": -10},
+  "committed": {"FLEX7": [8, 10], "FLEX8": [2, 10]},
+  "F_S_pp": 60,
+  "motion": {
+    "actions": ["up", "left", "up", "right", "up"],
+    "final_heading_rad": 0,
+    "final_xy_m": [0.7165063509461097, 0.125],
+    "distance_m": 0.75,
+    "contacts": 0,
+    "absolute_tolerance": 1e-7
+  }
+}

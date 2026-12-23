@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420">
+<rect width="920" height="420" fill="#fafafa"/>
+<g font-family="Helvetica, sans-serif" fill="#173649">
+<text x="55" y="38" font-size="22">Synthetic · Change penalty under high load · spatial</text>
+<text x="55" y="67" font-size="15">Matched control minus changed (percentage points)</text>
+<path d="M80 348.0 h790" stroke="#cbd5db"/>
+<text x="24" y="353.0">-100</text>
+<path d="M80 291.75 h790" stroke="#cbd5db"/>
+<text x="24" y="296.75">-50</text>
+<path d="M80 235.5 h790" stroke="#cbd5db"/>
+<text x="24" y="240.5">0</text>
+<path d="M80 179.25 h790" stroke="#cbd5db"/>
+<text x="24" y="184.25">50</text>
+<path d="M80 123.0 h790" stroke="#cbd5db"/>
+<text x="24" y="128.0">100</text>
+<text x="105.0" y="384" text-anchor="middle">FLEX1</text>
+<text x="210.71428571428572" y="384" text-anchor="middle">FLEX2</text>
+<text x="316.42857142857144" y="384" text-anchor="middle">FLEX3</text>
+<text x="422.14285714285717" y="384" text-anchor="middle">FLEX4</text>
+<text x="527.8571428571429" y="384" text-anchor="middle">FLEX5</text>
+<text x="633.5714285714286" y="384" text-anchor="middle">FLEX6</text>
+<text x="739.2857142857143" y="384" text-anchor="middle">FLEX7</text>
+<text x="845.0" y="384" text-anchor="middle">FLEX8</text>
+<text x="80" y="97" fill="#006b69">early</text>
+<circle cx="207.21428571428572" cy="123.0" r="3.5" fill="#006b69"/>
+<circle cx="630.0714285714286" cy="235.5" r="3.5" fill="#006b69"/>
+<path d="M630.0714285714286 235.5 L735.7857142857143 235.5" stroke="#006b69" stroke-width="3"/>
+<circle cx="735.7857142857143" cy="235.5" r="3.5" fill="#006b69"/>
+<path d="M735.7857142857143 235.5 L841.5 235.5" stroke="#006b69" stroke-width="3"/>
+<circle cx="841.5" cy="235.5" r="3.5" fill="#006b69"/>
+<text x="345" y="97" fill="#ab4220">late</text>
+<circle cx="214.21428571428572" cy="123.0" r="3.5" fill="#ab4220"/>
+<circle cx="637.0714285714286" cy="235.5" r="3.5" fill="#ab4220"/>
+<path d="M637.0714285714286 235.5 L742.7857142857143 235.5" stroke="#ab4220" stroke-width="3"/>
+<circle cx="742.7857142857143" cy="235.5" r="3.5" fill="#ab4220"/>
+<path d="M742.7857142857143 235.5 L848.5 235.5" stroke="#ab4220" stroke-width="3"/>
+<circle cx="848.5" cy="235.5" r="3.5" fill="#ab4220"/>
+</g></svg>

@@ -126,3 +126,41 @@ The formal default remains C1 and the 140-step visit is unchanged.
 Contact demonstrations and lossless masters are in
 demonstrations/media/boundary_contact/. Original C0 files are in
 demonstrations/media/C_scan/; C1 and C2 use the _pan and _hrtf suffixes.
+
+## Opt-in longitudinal study
+
+Run from the repository root. This separate engineering study leaves
+the v0.4.2 commands and locks intact. Read [operator instructions and
+limitations](docs/LONGITUDINAL.md), [exchange fields](docs/COMPARISON.md)
+and [software checks](docs/LONGITUDINAL_VALIDATION.md) first.
+
+Preview and test without audio hardware. The example stops after the 28
+stationary and 25 segment or memory trials at each assessment. Use new
+directories. Allow several hundred MB per partial visit.
+
+    python -m longitudinal plan --stage early --sequence 0 --out ../plan.json
+    python -m longitudinal validate
+    python -m longitudinal synthetic --stage early --data ../sim/early --limit 53
+    python -m longitudinal synthetic --stage late --data ../sim/late --limit 53
+    python -m longitudinal qc --data ../sim/early
+    python -m longitudinal replay --data ../sim/early
+    python -m longitudinal export --data ../sim --out ../comparison
+    python -m longitudinal report --data ../sim --out ../figures
+    python -m longitudinal resume --data ../sim/early
+
+Resume continues the locked mode, including any remaining full routes.
+The optional mixed model uses pandas, patsy and statsmodels. Install
+with `python -m pip install pandas patsy statsmodels` for group analysis.
+
+For supervised engineering checks only, prepare fixed speech first.
+The bank command uses an installed macOS voice offline. Other systems
+can supply checked WAVs as described in the operator guide.
+
+    python -m longitudinal bank --voice Samantha --out ../digits
+    python -m longitudinal visit --stage familiarisation --participant X01 \
+        --sequence 0 --gain 0.5 --bank ../digits --data ../study/X01/intro
+    python -m longitudinal resume --data ../study/X01/intro
+
+Never place these visits in a pilot folder. Keep data outside the
+repository. Use `python -m longitudinal --settings ../config-copy plan`
+with the same plan arguments to preview custom settings.
